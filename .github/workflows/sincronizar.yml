@@ -1,0 +1,84 @@
+name: Sincronizar apuntes
+
+# Solo se lanza por calendario o a mano: nunca desde pull requests, para que
+# nadie de fuera pueda ejecutar código con el secreto del vault.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Sincronizar aunque el vault no haya cambiado"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sincronizar
+  cancel-in-progress: false
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout de apuntes-daw
+        uses: actions/checkout@v4
+        with:
+          path: publico
+
+      - name: Último commit del vault que toca Año-2
+        id: vault
+        env:
+          GH_TOKEN: ${{ secrets.VAULT_READ_TOKEN }}
+          FORZAR: ${{ inputs.forzar || 'false' }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Falta el secreto VAULT_READ_TOKEN"
+            exit 1
+          fi
+          sha=$(gh api -X GET repos/Karsu1411/obsidian-vault/commits \
+                  -f sha=master -f path='02-Areas/DAW/Año-2' -f per_page=1 \
+                  --jq '.[0].sha')
+          if [ -z "$sha" ] || [ "$sha" = "null" ]; then
+            echo "::error::No se pudo leer el último commit del vault"
+            exit 1
+          fi
+          ultimo=$(cat publico/.ultimo-sha 2>/dev/null || true)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          if [ "$sha" = "$ultimo" ] && [ "$FORZAR" != "true" ]; then
+            echo "Sin cambios: el vault sigue en ${sha:0:7}"
+            echo "cambiado=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Vault ${ultimo:0:7} -> ${sha:0:7}"
+            echo "cambiado=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout disperso del vault (solo 02-Areas/DAW/Año-2)
+        if: steps.vault.outputs.cambiado == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: Karsu1411/obsidian-vault
+          ref: ${{ steps.vault.outputs.sha }}
+          token: ${{ secrets.VAULT_READ_TOKEN }}
+          path: vault
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /02-Areas/DAW/Año-2/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - name: Copiar, sanear y hacer commit
+        if: steps.vault.outputs.cambiado == 'true'
+        run: |
+          git -C publico config user.name "Karsu1411"
+          git -C publico config user.email "146368005+Karsu1411@users.noreply.github.com"
+          bash publico/.github/scripts/sincronizar.sh \
+            "vault/02-Areas/DAW/Año-2" publico "${{ steps.vault.outputs.sha }}"
+
+      - name: Push
+        if: steps.vault.outputs.cambiado == 'true'
+        run: git -C publico push origin HEAD
