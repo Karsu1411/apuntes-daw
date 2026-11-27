@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout de apuntes-daw
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: publico
 
@@ -58,7 +58,7 @@ jobs:
 
       - name: Checkout disperso del vault (solo 02-Areas/DAW/Año-2)
         if: steps.vault.outputs.cambiado == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: Karsu1411/obsidian-vault
           ref: ${{ steps.vault.outputs.sha }}
