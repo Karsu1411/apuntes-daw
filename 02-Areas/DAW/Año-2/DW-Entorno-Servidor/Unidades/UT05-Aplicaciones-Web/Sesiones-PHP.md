@@ -4,7 +4,7 @@ ambito: daw/año-2/dw-entorno-servidor/unidades/ut05-aplicaciones-web
 estado: activo
 fecha: 2026-11-21
 resumen: "session_start() carga en $_SESSION los datos que el servidor guarda para ese navegador; el navegador solo lleva el id aleatorio en la cookie PHPSESSID"
-fuente: "Aula virtual de DWES (David Arroyo), U.T. 5 Aplicaciones web (RA4), presentación «Construyendo memoria en la web: gestión de estado HTTP en PHP»"
+fuente: "Aula virtual de DWES (David Arroyo), U.T. 5 Aplicaciones web (RA4), presentación «Construyendo memoria en la web: gestión de estado HTTP en PHP» e infografía «Cookies y sesiones» (2026-11-25)"
 aliases: ["Sesiones (PHP)"]
 autoria: ia
 revisado_ia:
@@ -45,6 +45,16 @@ unset($_SESSION['pizza']);                            // borrar un dato
 
 **Dónde se guarda:** un archivo de texto por sesión, `sess_<id>`, con los datos serializados (`pizza|i:1;usuario|s:5:"admin";`). La carpeta la marca `session.save_path`: `/var/lib/php/sessions` en Debian/Ubuntu (lo que dicen las diapositivas); en la imagen Docker del entorno está vacía y PHP usa `/tmp`.
 
+**En XAMPP** (infografía «Cookies y sesiones», bloque 2), los archivos de sesión van en:
+
+| Sistema | Carpeta |
+|---|---|
+| Windows | `C:\xampp\tmp\` |
+| Linux | `/opt/lampp/temp/` |
+| macOS | `/Applications/XAMPP/xamppfiles/temp/` |
+
+Ejemplo del contenido de `/opt/lampp/temp/sess_8f4c91…`: `usuario|s:5:"admin";rol|s:13:"administrador";`.
+
 ## Ejemplo mínimo
 
 ```php
@@ -68,6 +78,8 @@ Cómo verificarlo: cada recarga suma 1. Abre la misma página en una ventana pri
 - **Sesión frente a [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cookies|cookie]]:** todo lo que decida permisos o tenga valor (usuario, rol, carrito) va en la sesión; en la cookie, solo preferencias que no importe que el usuario cambie.
 - **Sesión frente a base de datos:** la sesión es memoria de la visita; lo que tenga que durar (pedidos, usuarios) va a la base de datos ([[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT04-Acceso-A-Datos/_MOC|UT04]]).
 - Las diapositivas la llaman "totalmente segura": los datos sí están en el servidor, pero quien robe el id entra ([[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Secuestro-De-Sesion|secuestro de sesión]]).
+- **Coste:** la sesión ocupa recursos del servidor y PHP bloquea su archivo mientras dura cada petición; por la red solo viaja el id (la cookie manda todos sus datos en cada petición).
+- **Cuándo caduca:** no a los 24 minutos exactos; ver [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Expiracion-De-Sesion|Expiración de la sesión]].
 
 ## Preguntas de repaso
 ¿Qué hace `session_start()`?;;Si el navegador manda `PHPSESSID`, carga esa sesión en `$_SESSION`; si no, crea una nueva con un id aleatorio y lo envía en una cookie.
@@ -75,6 +87,7 @@ Cómo verificarlo: cada recarga suma 1. Abre la misma página en una ventana pri
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cookies|Cookies]]
+- [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Expiracion-De-Sesion|Expiración de la sesión]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cerrar-Sesion|Cerrar sesión]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Autenticacion-Con-Sesiones|Autenticación con sesiones]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT04-Acceso-A-Datos/Patron-PRG|Patrón PRG]] y [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT04-Acceso-A-Datos/Mensajes-Flash|mensajes flash]]: los dos se apoyan en la sesión

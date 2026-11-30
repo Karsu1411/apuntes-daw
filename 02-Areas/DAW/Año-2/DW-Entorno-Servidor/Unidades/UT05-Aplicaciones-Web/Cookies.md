@@ -4,7 +4,7 @@ ambito: daw/año-2/dw-entorno-servidor/unidades/ut05-aplicaciones-web
 estado: activo
 fecha: 2026-11-21
 resumen: "Par clave-valor que el servidor manda con setcookie() y el navegador devuelve en cada petición; vive en el cliente, así que solo vale para lo que no importe que el usuario cambie"
-fuente: "Aula virtual de DWES (David Arroyo), U.T. 5 Aplicaciones web (RA4), presentación «Construyendo memoria en la web: gestión de estado HTTP en PHP»"
+fuente: "Aula virtual de DWES (David Arroyo), U.T. 5 Aplicaciones web (RA4), presentación «Construyendo memoria en la web: gestión de estado HTTP en PHP» e infografía «Cookies y sesiones» (2026-11-25)"
 aliases: ["Cookies (PHP)"]
 autoria: ia
 revisado_ia:
@@ -46,6 +46,27 @@ setcookie('tema', '', time() - 3600);                   // borrar: caducidad en 
 - Cada navegador las separa por dominio.
 - `$_COOKIE` es una superglobal: está en todo el script.
 
+**Atributos** (infografía «Cookies y sesiones», bloques 5, 6 y 9). Con un array de opciones (PHP 7.3 o más) se ponen todos a la vez:
+
+| Atributo | Para qué |
+|---|---|
+| `expires` / Max-Age | Fecha o duración; sin él, cookie de sesión |
+| `path` | Ruta de la aplicación en la que se envía |
+| `domain` | Dominio al que se aplica |
+| `secure` | Solo se envía por HTTPS |
+| `samesite` | Restringe el envío desde otros sitios (`Lax`: no va en los POST que vienen de fuera) |
+| `httponly` | JavaScript no puede leerla (`document.cookie`): un XSS no la roba |
+
+```php
+setcookie('recordar_email', $email, [
+    'expires'  => time() + 30 * 24 * 3600,
+    'httponly' => true,
+    'samesite' => 'Lax',
+]);
+```
+
+Desde JavaScript (en el cliente) también se crean, pero sin `HttpOnly`: `document.cookie = "idioma=es; max-age=3600; path=/";`
+
 ## Ejemplo mínimo
 
 ```php
@@ -76,6 +97,17 @@ Cómo verificarlo: la primera carga dice "Primera visita"; la segunda, la fecha.
 | Capacidad | Unos 4 KB de texto | Lo que quepa en el disco; admite arrays |
 | Uso | Preferencias de interfaz, "recordar idioma" | Autenticación, carritos, datos críticos |
 
+**Qué guardar en cada sitio** (la misma infografía, bloques 11 y 13):
+
+| Información | Dónde |
+|---|---|
+| Idioma, tema claro u oscuro, preferencias visuales, aceptación de cookies | Cookie |
+| Usuario autenticado, permisos y roles, datos temporales de un formulario, token CSRF | Sesión |
+| Carrito de la compra | Sesión o base de datos |
+| Recordar el inicio de sesión | Cookie con un token seguro que se valida en el servidor (nunca el usuario o el rol) |
+
+En resumen: en una **cookie**, lo pequeño y persistente cuya modificación no comprometa la aplicación; en la **sesión**, lo que debe controlar el servidor; en la **base de datos**, lo que tiene que durar independientemente del navegador. Ventajas de la cookie que cita la infografía: dura días o meses, no gasta recursos del servidor ni bloquea el archivo de sesión y no hace falta `session_start()`.
+
 ## Preguntas de repaso
 Escribe una cookie `tema` con valor `oscuro` que dure 30 días, y bórrala después;;`setcookie('tema', 'oscuro', time() + 30 * 24 * 3600);` y para borrar `setcookie('tema', '', time() - 3600);`
 ¿Por qué `$_COOKIE` no tiene la cookie en la misma petición del `setcookie()`?;;Porque `setcookie()` solo añade la cabecera a la respuesta; el navegador la devuelve en la petición siguiente.
@@ -84,3 +116,4 @@ Escribe una cookie `tema` con valor `oscuro` que dure 30 días, y bórrala despu
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/HTTP-Sin-Estado|HTTP sin estado]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Sesiones-PHP|Sesiones en PHP]]: la sesión también usa una cookie, `PHPSESSID`
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT04-Acceso-A-Datos/Escapar-La-Salida|Escapar la salida]]
+- Infografía «Cookies y sesiones» (fuente)

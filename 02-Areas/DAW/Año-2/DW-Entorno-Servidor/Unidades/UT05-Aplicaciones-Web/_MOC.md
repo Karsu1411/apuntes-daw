@@ -31,7 +31,7 @@ Cada concepto tiene su nota, pensada como documentación para consultar al progr
 
 ## Estado actual
 
-Convertida al formato por concepto el 2026-11-21 (antes, una sola nota `formato/clase` del 2026-10-27): 7 notas de concepto. Es lo que se da ahora en clase: va por la vía mínima del plan de estudio hasta que la vía desde cero llegue a DWES (tramo 2).
+Convertida al formato por concepto el 2026-11-21 (antes, una sola nota `formato/clase` del 2026-10-27). El 2026-11-29 se asimilaron las tres infografías de noviembre: 9 notas de concepto (nuevas: Expiración de la sesión y Autenticación con JSON) y el ejercicio 4. Es lo que se da ahora en clase: va por la vía mínima del plan de estudio hasta que la vía desde cero llegue a DWES (tramo 2).
 
 ## Enlaces clave
 
@@ -42,9 +42,11 @@ Convertida al formato por concepto el 2026-11-21 (antes, una sola nota `formato/
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cookies|Cookies]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Sesiones-PHP|Sesiones en PHP]] (incluye cookies frente a sesiones)
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Sesion-Sin-Cookies|Sesión sin cookies]] (el id en la URL o en el formulario)
+- [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Expiracion-De-Sesion|Expiración de la sesión]] (gc_maxlifetime, cookie_lifetime y cierre por inactividad)
 
 **Usuarios y seguridad**
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Autenticacion-Con-Sesiones|Autenticación con sesiones]]
+- [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Autenticacion-Con-JSON|Autenticación con JSON]] (usuarios y roles en un fichero, fuera de htdocs o con .htaccess)
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cerrar-Sesion|Cerrar sesión]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Secuestro-De-Sesion|Secuestro de sesión]]
 
@@ -173,6 +175,80 @@ Cada ejercicio mezcla varios conceptos. Archivos en `htdocs/ejercicios/ut05-apli
 > ```
 > Comprobación: abrir `privada.php` sin haber entrado lleva al login; tras entrar, el `PHPSESSID` es distinto del que había en el login; tras salir, volver atrás con el navegador y recargar `privada.php` lleva otra vez al login.
 
+**4. Login con `usuarios.json`, roles y caducidad (medio-alto).** *Mezcla: [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Autenticacion-Con-JSON|Autenticación con JSON]], [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Expiracion-De-Sesion|Expiración de la sesión]], [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Secuestro-De-Sesion|Secuestro de sesión]], [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cerrar-Sesion|Cerrar sesión]].* Carpeta con `datos/usuarios.json` y `app/`. Un script `crear_usuarios.php` crea el JSON con dos usuarios (`ana`, rol `admin`; `luis`, rol `alumno`) y sus contraseñas con `password_hash()`. En `app/`: un `sesion.php` común con la configuración segura (`use_strict_mode`, `use_only_cookies`, `httponly`, `samesite`) y el cierre tras 20 minutos sin actividad; `login.php`, que lee el JSON, comprueba con `password_verify()`, regenera el id y guarda usuario y rol; `panel.php`, solo para el rol `admin` (al otro, 403 «Acceso denegado»), y `salir.php` con logout completo. Prueba la caducidad cambiando a mano `ultimaActividad` en el archivo de sesión.
+
+> [!success]- Solución
+> ```php
+> <?php // crear_usuarios.php: se ejecuta una vez (php crear_usuarios.php) y crea datos/usuarios.json
+> $usuarios = [
+>     'ana'  => ['password' => password_hash('admin2026', PASSWORD_DEFAULT), 'rol' => 'admin'],
+>     'luis' => ['password' => password_hash('alumno2026', PASSWORD_DEFAULT), 'rol' => 'alumno'],
+> ];
+> file_put_contents(__DIR__ . '/datos/usuarios.json', json_encode($usuarios, JSON_PRETTY_PRINT));
+> ```
+> ```php
+> <?php // sesion.php: configuración segura y caducidad, común a todas las páginas
+> ini_set('session.use_strict_mode', '1');
+> ini_set('session.use_only_cookies', '1');
+> ini_set('session.cookie_httponly', '1');
+> ini_set('session.cookie_samesite', 'Lax');
+> session_start();
+> const TIEMPO_MAXIMO = 1200;   // 20 minutos
+> if (isset($_SESSION['usuario'], $_SESSION['ultimaActividad']) && time() - $_SESSION['ultimaActividad'] > TIEMPO_MAXIMO) {
+>     $_SESSION = [];
+>     setcookie(session_name(), '', time() - 3600, '/');
+>     session_destroy();
+>     header('Location: login.php?caducada=1');
+>     exit;
+> }
+> $_SESSION['ultimaActividad'] = time();
+> ```
+> ```php
+> <?php // login.php
+> require 'sesion.php';
+> $usuarios = json_decode(file_get_contents(__DIR__ . '/../datos/usuarios.json'), true);
+> $error = isset($_GET['caducada']) ? 'Tu sesión ha caducado.' : '';
+> if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+>     $usuario = $_POST['usuario'] ?? '';
+>     $clave = $_POST['clave'] ?? '';
+>     if (isset($usuarios[$usuario]) && password_verify($clave, $usuarios[$usuario]['password'])) {
+>         session_regenerate_id(true);
+>         $_SESSION['usuario'] = $usuario;
+>         $_SESSION['rol'] = $usuarios[$usuario]['rol'];
+>         header('Location: panel.php', true, 303);
+>         exit;
+>     }
+>     $error = 'Usuario o contraseña incorrectos.';
+> }
+> ?>
+> <?php if ($error): ?><p><?= $error ?></p><?php endif; ?>
+> <form method="post"><input name="usuario"><input name="clave" type="password"><button>Entrar</button></form>
+> ```
+> ```php
+> <?php // panel.php: solo para el rol admin
+> require 'sesion.php';
+> if (!isset($_SESSION['usuario'])) {
+>     header('Location: login.php');
+>     exit;
+> }
+> if ($_SESSION['rol'] !== 'admin') {
+>     http_response_code(403);
+>     exit('Acceso denegado');
+> }
+> ?>
+> <p>Panel de <?= htmlspecialchars($_SESSION['usuario']) ?>. <a href="salir.php">Salir</a></p>
+> ```
+> ```php
+> <?php // salir.php
+> require 'sesion.php';
+> $_SESSION = [];
+> setcookie(session_name(), '', time() - 3600, '/');
+> session_destroy();
+> header('Location: login.php');
+> exit;
+> ```
+> Comprobación (con PHP 8.0, el 2026-11-29): `panel.php` sin sesión lleva al login; con una contraseña mala sale «Usuario o contraseña incorrectos.»; `ana` entra en el panel; con `ultimaActividad` retrasada 1300 segundos, `panel.php` lleva a `login.php?caducada=1`; `luis` recibe 403; tras `salir.php` no queda la cookie `PHPSESSID`. En una app de verdad, `datos/` iría fuera de `htdocs` o con un `.htaccess` (`Require all denied`).
+
 ### Variantes para la cola de ejercicios
 
 El ejercicio 3 es el que mezcla toda la unidad. Cuando la unidad se cierre (vía desde cero, fase 4), entra en la cola del plan de estudio y cada repetición rehace sin mirar la variante siguiente (Método de código, fase 5).
@@ -197,7 +273,10 @@ Comprobado con PHP 8.0.30 (la imagen del entorno Docker) el 2026-10-27.
 ## Dudas / por aclarar
 
 - RA4 (30-11) no tiene enunciado ni prueba escrita en el aula: ¿sigue la misma aplicación de RA2, RA3 y RA6? → Preguntas para el profesor
-- ¿David pide en las entregas el logout completo (vaciar `$_SESSION` y borrar la cookie) o basta con `session_unset()` + `session_destroy()` como en RA2? → Preguntas para el profesor
+- ¿David pide en las entregas el logout completo (vaciar `$_SESSION` y borrar la cookie) o basta con `session_unset()` + `session_destroy()` como en RA2? La infografía de expiración también usa solo `session_unset()` + `session_destroy()`. → Preguntas para el profesor
+- ¿Quiere los usuarios en un `usuarios.json`, como la infografía de autenticación, o vale una tabla de la BD si la aplicación ya la tiene? En la entrega del RA4 van en la BD, justificado en su documento. → Preguntas para el profesor
+- La infografía «Cookies y sesiones» pone `session.cookie_secure = 1` y la de expiración, `0` en localhost. Resuelto: en `http://localhost` tiene que ser 0 o la cookie no se envía (ver [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Secuestro-De-Sesion|Secuestro de sesión]]).
+- La infografía de JSON lo llama «seguro y escalable»: seguro si se protege el fichero, pero con muchos usuarios o altas a la vez escala peor que una BD (ver [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Autenticacion-Con-JSON|Autenticación con JSON]]).
 
 ## Material de clase
 

@@ -41,6 +41,8 @@ exit;
 
 El enunciado de RA2 usa `session_unset()` + `session_destroy()`: también vale, pero deja la cookie en el navegador.
 
+El cierre por inactividad de la infografía «Sesiones y expiración» usa `session_unset()` + `session_destroy()`, igual que el enunciado de RA2: borra los datos pero deja la cookie en el navegador ([[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Expiracion-De-Sesion|Expiración de la sesión]]).
+
 ## Ejemplo mínimo
 
 ```php

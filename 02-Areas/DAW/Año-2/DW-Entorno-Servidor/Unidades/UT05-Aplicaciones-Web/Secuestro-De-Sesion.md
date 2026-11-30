@@ -29,7 +29,7 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 El **secuestro de sesión** (*session hijacking*) es entrar como otro usuario usando su id de sesión. La sesión guarda los datos en el servidor, pero la llave (`PHPSESSID`) va y viene por la red: quien la consiga (de una URL con el id, de una red sin HTTPS o con un script inyectado que lea `document.cookie`) es ese usuario para el servidor. Una variante es la **fijación** (*session fixation*): el atacante hace que la víctima use un id que él ya conoce y espera a que inicie sesión.
 
 > [!note] Ampliado
-> Las diapositivas solo nombran el riesgo de pasar el id por la URL. Las defensas de abajo son elaboración propia.
+> Las diapositivas solo nombran el riesgo de pasar el id por la URL. La configuración segura (`httponly`, `secure`, `samesite`, `use_strict_mode`, `use_only_cookies`) está en la infografía «Cookies y sesiones» y en la infografía «Sesiones y expiración» (noviembre). Sigue siendo elaboración propia `session_regenerate_id(true)`.
 
 ## Sintaxis
 
@@ -44,6 +44,18 @@ session_start();
 // justo después de validar usuario y contraseña:
 session_regenerate_id(true);   // id nuevo; true borra el archivo del anterior
 ```
+
+**La misma configuración en `php.ini`** (en XAMPP para Linux, `/opt/lampp/etc/php.ini`), como la recomiendan las infografías:
+
+```ini
+session.use_strict_mode = 1     ; rechaza ids de sesión que no ha creado el servidor
+session.use_only_cookies = 1    ; el id nunca viaja en la URL
+session.cookie_httponly = 1
+session.cookie_secure = 0       ; en localhost; 1 en producción (HTTPS)
+session.cookie_samesite = Lax
+```
+
+Sin tocar `php.ini` (por ejemplo, en el XAMPP de clase), se ponen con `ini_set('session.use_strict_mode', '1');` y los demás antes de `session_start()`, como en la entrega del RA4. La infografía «Cookies y sesiones» pone `cookie_secure = 1`; en `http://localhost` eso hace que la cookie no se envíe y la sesión se pierda en cada petición, así que en local va a 0, como dice la de expiración.
 
 ## Ejemplo mínimo
 

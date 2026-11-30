@@ -4,7 +4,7 @@ ambito: daw/año-2/dw-entorno-servidor/unidades/ut05-aplicaciones-web
 estado: activo
 fecha: 2026-11-21
 resumen: "Login con password_verify() contra un hash, el usuario en $_SESSION tras regenerar el id, y cada página privada comprueba la sesión al principio y si no redirige al login"
-fuente: "Elaboración propia sobre la U.T. 5 Aplicaciones web (RA4) del aula de DWES (David Arroyo) y el enunciado de RA2 (login y logout); password_hash y password_verify, de la documentación de PHP"
+fuente: "Aula virtual de DWES (David Arroyo), U.T. 5 Aplicaciones web (RA4): infografía «Autenticación segura con JSON» (2026-11-23) para password_hash, password_verify y roles; el enunciado de RA2 (login y logout); session_regenerate_id y el mensaje único, elaboración propia"
 aliases: ["Autenticación con sesiones (PHP)"]
 autoria: ia
 revisado_ia:
@@ -32,9 +32,10 @@ El patrón de login de una aplicación PHP junta lo de toda la unidad:
 2. Si es correcta: `session_regenerate_id(true)` ([[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Secuestro-De-Sesion|secuestro de sesión]]), el usuario a `$_SESSION` y redirección ([[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT04-Acceso-A-Datos/Patron-PRG|PRG]]).
 3. **Cada página privada** empieza comprobando la sesión; sin usuario, redirige al login y corta.
 4. **Salir:** [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cerrar-Sesion|logout completo]].
+5. **Roles:** el rol del usuario se guarda también en `$_SESSION['rol']` (nunca en una cookie) y cada página comprueba el que necesita. Con los usuarios en un fichero, ver [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Autenticacion-Con-JSON|Autenticación con JSON]].
 
 > [!note] Ampliado
-> La unidad da sesiones y el enunciado de RA2 pide login y logout; `password_hash()` y `password_verify()` son elaboración propia.
+> `password_hash()`, `password_verify()` y el rol en `$_SESSION` están en la infografía «Autenticación segura con JSON» (2026-11-23); antes de esa fecha eran elaboración propia. Siguen siendo elaboración propia `session_regenerate_id(true)` (ver [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Secuestro-De-Sesion|Secuestro de sesión]]) y el mensaje único de error.
 
 ## Sintaxis
 
@@ -83,6 +84,8 @@ Escribe la guardia del principio de una página privada;;`session_start(); if (!
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Sesiones-PHP|Sesiones en PHP]]
+- [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Autenticacion-Con-JSON|Autenticación con JSON]]: los usuarios en un fichero en vez de en la BD
+- [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Expiracion-De-Sesion|Expiración de la sesión]]: cerrar la sesión tras un tiempo sin actividad
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Cerrar-Sesion|Cerrar sesión]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT05-Aplicaciones-Web/Secuestro-De-Sesion|Secuestro de sesión]]
 - [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT04-Acceso-A-Datos/Validacion-En-Servidor|Validación en servidor]]
