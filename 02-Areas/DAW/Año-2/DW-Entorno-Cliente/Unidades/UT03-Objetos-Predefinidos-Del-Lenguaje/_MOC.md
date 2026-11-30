@@ -74,7 +74,7 @@ Convertida al formato por concepto el 2026-11-21 desde los apuntes interactivos 
 
 - Los objetos nativos (String, Number, Math, Date) se prueban con `node archivo.js`; los del navegador necesitan página: `index.html` + `app.js` con `defer`, servidos con `python3 -m http.server 8000` (con `file://`, `location.hostname` sale vacío y las ventanas y el almacenamiento se comportan distinto).
 - F12 → Application → Local Storage / Session Storage para ver y borrar las claves.
-- El laboratorio del aula pide VS Code con Live Server; aquí basta servir su carpeta con `python3 -m http.server 8000` y abrir `http://localhost:8000/2026-11-18-laboratorio-ud3-errores-frecuentes.html` (el original está en el espejo).
+- El laboratorio del aula pide VS Code con Live Server; aquí basta servir su carpeta con `python3 -m http.server 8000` y abrir `http://localhost:8000/2026-11-18-laboratorio-ud3-errores-frecuentes.html` (el original no se guarda: se descarga del aula).
 - Carpeta: `~/dev/daw/entorno-cliente/ejercicios/ut03/`.
 
 ## Ejercicios

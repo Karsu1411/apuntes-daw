@@ -75,7 +75,7 @@ Convertida al formato por concepto el 2026-11-27 (antes, un esqueleto con el cro
 ## En mi entorno
 
 - Todo lo de los temas 1 y 2 se prueba con `node archivo.js`: no usa el navegador.
-- Los HTML del aula traen editores que ejecutan el código en la propia página, sin red; para abrirlos basta el navegador (el material propone VS Code con Live Server). Los originales están en el espejo (`~/Documentos/02-Areas/DAW/Año-2/DW-Entorno-Cliente/`).
+- Los HTML del aula traen editores que ejecutan el código en la propia página, sin red; para abrirlos basta el navegador (el material propone VS Code con Live Server). Los originales no se guardan, solo sus copias en Markdown: para ejecutarlos, se descargan del aula.
 - El material pide guardar el proyecto como `calculos.js` (tema 1) e `inventario.js` (tema 2). Carpeta: `~/dev/daw/entorno-cliente/ejercicios/ut04/`.
 
 ## Ejercicios
