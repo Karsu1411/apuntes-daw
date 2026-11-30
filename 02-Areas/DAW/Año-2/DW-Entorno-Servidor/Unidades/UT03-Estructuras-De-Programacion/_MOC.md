@@ -66,7 +66,7 @@ La aplicación de clase (`restauranteRN`) es el modelo para la tarea del RA3:
 
 ## En mi entorno
 
-- En clase: XAMPP en `/opt/lampp`, con el directorio de trabajo enlazado en `htdocs`, y Eclipse para PHP (pasos en "Apuntes originales de clase"; capturas fuera del vault: añadir a programas, icono en el escritorio y directorio de trabajo).
+- En clase: XAMPP en `/opt/lampp`, con el directorio de trabajo enlazado en `htdocs`, y Eclipse para PHP (pasos en "Apuntes originales de clase"; las capturas ya no se guardan).
 - En el portátil: Docker en `~/dev/daw/entorno-servidor` y PhpStorm en vez de Eclipse. No hace falta el enlace simbólico de clase: `htdocs` de la carpeta ya es la raíz web.
 - Ejercicios de esta nota en `htdocs/ejercicios/ut03-estructuras-de-programacion/` (`http://localhost/ejercicios/ut03-estructuras-de-programacion/...`); la entrega en `htdocs/entregas/ra3-capa-de-negocio/`.
 - La carpeta antigua `htdocs/ut03-estructuras-de-programacion/` tiene lo que se hizo en clase el 06-10 (login, categorías, productos).

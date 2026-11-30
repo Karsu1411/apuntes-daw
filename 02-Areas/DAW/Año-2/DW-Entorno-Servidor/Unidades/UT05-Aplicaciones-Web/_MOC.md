@@ -283,7 +283,7 @@ Comprobado con PHP 8.0.30 (la imagen del entorno Docker) el 2026-10-27.
 - Diapositivas (copia en Markdown): gestión del estado en HTTP.
 - Infografía: patrón POST/Redirect/GET (incrustada en [[02-Areas/DAW/Año-2/DW-Entorno-Servidor/Unidades/UT04-Acceso-A-Datos/Patron-PRG|Patrón PRG]]).
 - Ejemplo: gestion_alumnos.
-- Infografías (copias en Markdown; el PNG original, en el espejo):
+- Infografías (transcritas a Markdown; el PNG ya no se guarda):
   - Autenticación segura con JSON (2026-11-23): usuarios y roles en un JSON con `password_hash`, fuera de htdocs o con `.htaccess`.
   - Cookies y sesiones (2026-11-25): comparativa, atributos de las cookies, `php.ini` seguro y qué guardar en cada mecanismo.
   - Sesiones y expiración (2026-11-26): `gc_maxlifetime`, `cookie_lifetime` y cierre por 20 minutos de inactividad.
