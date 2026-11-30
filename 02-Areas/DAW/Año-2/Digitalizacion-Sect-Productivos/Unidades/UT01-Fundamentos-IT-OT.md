@@ -127,7 +127,7 @@ Digitalizar no basta: una empresa solo se transforma cuando sus procesos se redi
 ## Fuente y fecha
 
 - Manual de aprendizaje de la UT1, 25-09-2026 (PDF), con 4 actividades y su solucionario.
-- Presentación "Modelos de empresa, digitalización y el medio ambiente" del bloque "TD sostenible", 09-10-2026 (copia en Markdown, 15 diapositivas; original en el espejo).
+- Presentación "Modelos de empresa, digitalización y el medio ambiente" del bloque "TD sostenible", 09-10-2026 (copia en Markdown, 15 diapositivas).
 - Esquema del modelo circular y hojas VentasTienda y TechWeb Solution, 02-10-2026.
 
 ## Aplicación a un caso
