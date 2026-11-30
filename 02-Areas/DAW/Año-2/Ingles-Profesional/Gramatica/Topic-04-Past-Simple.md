@@ -172,9 +172,9 @@ Pasado de *go, take, write, buy, think*;;*went, took, wrote, bought, thought.*
 Respuesta corta negativa a *Did you call her?*;;*No, I didn't.*
 
 ## Material de clase
-- Explicaciones: Past simple, explicación 1, Past simple, explicación 2, Past simple, explicación 3
-- Ejercicios: Past simple, ejercicio 1, Past simple, ejercicio 2, Past simple, ejercicio 3
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-04-contenido-past-simple-explicacion-1|Past simple, explicación 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-04-contenido-past-simple-explicacion-2|Past simple, explicación 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-04-contenido-past-simple-explicacion-3|Past simple, explicación 3]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-04-ejercicios-past-simple-ejercicio-1|Past simple, ejercicio 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-04-ejercicios-past-simple-ejercicio-2|Past simple, ejercicio 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-04-ejercicios-past-simple-ejercicio-3|Past simple, ejercicio 3]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Topic-03-Past-Continuous|Topic 3 — Past Continuous]]: binomio pasado continuo – pasado simple

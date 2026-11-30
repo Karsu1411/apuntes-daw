@@ -112,9 +112,9 @@ Hazlos por escrito antes de abrir la solución. Los ejercicios del aula (1–6) 
 > 8. *If I **have** time, I will call you.*
 
 ## Material de clase
-- Explicaciones: Conditionals second, Conditionals third, Conditionals zero, first y unless, Unless
-- Ejercicios: 1. Conditionals 0–2, 2. Conditional sentences, 3. First conditional, 4. Second conditional, 5. Third conditional, 6. Unless ex
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-contenido-conditionals-second|Conditionals second]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-contenido-conditionals-third|Conditionals third]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-contenido-conditionals-zero-first-unless|Conditionals zero, first y unless]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-contenido-unless|Unless]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-ejercicios-1-conditionals-0-2|1. Conditionals 0–2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-ejercicios-2-conditional-sentences|2. Conditional sentences]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-ejercicios-3-first-conditional|3. First conditional]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-ejercicios-4-second-conditional|4. Second conditional]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-ejercicios-5-third-conditional|5. Third conditional]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-08-ejercicios-6-unless-ex|6. Unless ex]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Topic-05-Future-Simple|Topic 5 — Future Simple]]: *will* y las oraciones temporales con presente

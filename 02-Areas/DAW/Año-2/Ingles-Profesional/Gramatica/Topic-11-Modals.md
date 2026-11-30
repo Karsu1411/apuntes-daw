@@ -141,9 +141,9 @@ Hazlos por escrito antes de abrir la solución. Los ejercicios del aula (Ex 1–
 > 10. *She must finish the report.* (el modal no lleva -s)
 
 ## Material de clase
-- Explicaciones: Modals 1, Modals 2.1, Modals 2.2, Modals 3
-- Ejercicios: Ejercicio 1, Ejercicio 2, Ejercicio 3
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-11-contenido-modals-1|Modals 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-11-contenido-modals-2-1|Modals 2.1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-11-contenido-modals-2-2|Modals 2.2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-11-contenido-modals-3|Modals 3]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-11-ejercicios-ex-1|Ejercicio 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-11-ejercicios-ex-2|Ejercicio 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-11-ejercicios-ex-3|Ejercicio 3]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Topic-09-Passive-Voice|Topic 9 — Passive Voice]]: pasiva con modales (*must be signed*)

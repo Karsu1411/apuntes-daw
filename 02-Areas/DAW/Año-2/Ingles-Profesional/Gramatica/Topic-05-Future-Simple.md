@@ -158,9 +158,9 @@ Hazlos por escrito antes de abrir la solución. Los ejercicios del aula están e
 ¿Para qué se usa *Shall I…?*;;Para ofrecerse a hacer algo: *Shall I carry your bag?*
 
 ## Material de clase
-- Explicaciones: Future simple, explicación 1, Future simple, explicación 2
-- Ejercicios: Future simple, ejercicio 2 (will), Future simple, ejercicio 3 y Future simple, ejercicio 1
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-05-contenido-future-simple-explicacion-1|Future simple, explicación 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-05-contenido-future-simple-explicacion-2|Future simple, explicación 2]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-05-ejercicios-future-simple-ejercicio-2-will|Future simple, ejercicio 2 (will)]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-05-ejercicios-future-simple-ejercicio-3|Future simple, ejercicio 3]] y [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-05-ejercicios-future-simple-ejercicio-1|Future simple, ejercicio 1]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Topic-02-Present-Continuous|Topic 2 — Present Continuous]]: el uso para planes acordados

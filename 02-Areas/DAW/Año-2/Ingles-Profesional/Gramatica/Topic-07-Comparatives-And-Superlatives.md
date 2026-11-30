@@ -110,9 +110,9 @@ Hazlos por escrito antes de abrir la solución. Los ejercicios del aula (Ex 1–
 > 8. *Paul is the tallest in the team.*
 
 ## Material de clase
-- Explicaciones: Explicación 1, Explicación 2
-- Ejercicios: Ejercicio 1, Ejercicio 2, Ejercicio 3
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-07-contenido-explicacion-1|Explicación 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-07-contenido-explicacion-2|Explicación 2]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-07-ejercicios-ex-1|Ejercicio 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-07-ejercicios-ex-2|Ejercicio 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-07-ejercicios-ex-3|Ejercicio 3]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - Writing: comparar es útil en artículos y reseñas

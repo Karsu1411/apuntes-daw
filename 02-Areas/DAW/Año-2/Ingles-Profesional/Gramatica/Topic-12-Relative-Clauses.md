@@ -125,9 +125,9 @@ Hazlos por escrito antes de abrir la solución. Los ejercicios del aula (Ex 1–
 > 9. No: *who* es el sujeto de *lives*.
 
 ## Material de clase
-- Explicaciones: Relative clauses 1, Relative clauses 2
-- Ejercicios: Ejercicio 1, Ejercicio 2, Ejercicio 3, Ejercicio 4
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-12-contenido-relative-clauses-1|Relative clauses 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-12-contenido-relative-clauses-2|Relative clauses 2]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-12-ejercicios-ex-1|Ejercicio 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-12-ejercicios-ex-2|Ejercicio 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-12-ejercicios-ex-3|Ejercicio 3]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-12-ejercicios-ex-4|Ejercicio 4]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - Writing: las de relativo enlazan ideas en emails y artículos

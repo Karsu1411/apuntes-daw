@@ -158,10 +158,10 @@ Forma -ing de *make*, *lie* y *stop*;;*making* (quita la -e), *lying* (-ie → -
 Orden de una pregunta Wh- en present continuous;;Wh- + be + sujeto + verbo-ing: *What are you doing?*
 
 ## Material de clase
-- Explicaciones: Present continuous, explicación 1, Present continuous, explicación 2
-- Ejercicios: Present continuous 1, Present continuous 2, Present continuous 3, Present continuous 4
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-02-contenido-present-continuous-explicacion-1|Present continuous, explicación 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-02-contenido-present-continuous-explicacion-2|Present continuous, explicación 2]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-02-ejercicios-present-continuous-1|Present continuous 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-02-ejercicios-present-continuous-2|Present continuous 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-02-ejercicios-present-continuous-3|Present continuous 3]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-02-ejercicios-present-continuous-4|Present continuous 4]]
 - Enlace del aula: [Present Continuous Use (perfect-english-grammar.com)](https://www.perfect-english-grammar.com/present-continuous-use.html)
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Topic-01-Present-Simple|Topic 1 — Present Simple]]: contraste simple / continuo

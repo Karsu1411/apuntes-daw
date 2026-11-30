@@ -135,9 +135,9 @@ Hazlos por escrito antes de abrir la solución. Los ejercicios del aula (Ex 1–
 > 8. *The technician told us not to touch the cable.*
 
 ## Material de clase
-- Explicaciones: Reported speech 1, Reported speech 2, Reported speech 3, Reported speech 4
-- Ejercicios: Ejercicio 1, Ejercicio 2, Ejercicio 3
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-10-contenido-reported-speech-1|Reported speech 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-10-contenido-reported-speech-2|Reported speech 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-10-contenido-reported-speech-3|Reported speech 3]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-10-contenido-reported-speech-4|Reported speech 4]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-10-ejercicios-ex-1|Ejercicio 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-10-ejercicios-ex-2|Ejercicio 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-10-ejercicios-ex-3|Ejercicio 3]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Topic-06-Perfect-Tenses|Topic 6 — Perfect Tenses]]: el past perfect al que retroceden los pasados

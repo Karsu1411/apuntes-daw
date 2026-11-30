@@ -136,9 +136,9 @@ En *I was cooking when the phone rang*, ¿qué tiempo lleva cada acción y por q
 ¿Se puede decir *I was needing a shower*?;;No: *need* es un verbo de estado; *I needed a shower.*
 
 ## Material de clase
-- Explicaciones: Past continuous, explicación 1, Past continuous, explicación 2
-- Ejercicios: Past continuous, ejercicio 1, Past continuous, ejercicio 2, Past continuous, ejercicio 3
-- Originales: en el espejo, `~/Documentos/02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/` (enlace en cada fuente de "Material de clase"); la descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
+- Explicaciones: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-03-contenido-past-continuous-explicacion-1|Past continuous, explicación 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-03-contenido-past-continuous-explicacion-2|Past continuous, explicación 2]]
+- Ejercicios: [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-03-ejercicios-past-continuous-ejercicio-1|Past continuous, ejercicio 1]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-03-ejercicios-past-continuous-ejercicio-2|Past continuous, ejercicio 2]], [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Fuentes/2026-10-28-topic-03-ejercicios-past-continuous-ejercicio-3|Past continuous, ejercicio 3]]
+- Originales: borrados tras verificar la conversión; quedan las copias en Markdown de "Material de clase". La descarga en bruto del aula sigue en `~/Documentos/Aula-Virtual/Ingles/`
 
 ## Relacionado
 - [[02-Areas/DAW/Año-2/Ingles-Profesional/Gramatica/Topic-04-Past-Simple|Topic 4 — Past Simple]]: el otro miembro del binomio
