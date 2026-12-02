@@ -81,7 +81,8 @@ Convertida al formato por concepto el 2026-11-20 (antes, una sola nota `formato/
 
 ## En mi entorno
 
-- En el aula y en la práctica: Ubuntu con `apache2` 2.4 (comandos con `sudo`), en la máquina virtual limpia del inicio de curso. En WSL sin systemd, `sudo service apache2 reload|restart` en lugar de `systemctl`.
+- En el aula y en la práctica: Ubuntu con `apache2` 2.4 (comandos con `sudo`). En WSL sin systemd, `sudo service apache2 reload|restart` en lugar de `systemctl`.
+- Máquina virtual propia: Ubuntu Server 24.04 en KVM/QEMU con quickemu (`~/VMs/ubuntu-server-24.04.conf`, `port_forwards=("8080:80" "8443:443")`, en plural), usuario `julinho`, host `servidor-tornillo`, por SSH con `ssh -p 22220 julinho@localhost`. Desde el navegador del portátil: `/etc/hosts` con `127.0.0.1 tienda.test blog.test` y la URL con el puerto (`:8080`, `:8443`). Para Apache, las peticiones del portátil llegan desde la pasarela de QEMU (`10.0.2.2`), no desde 127.0.0.1.
 - En el portátil: solo Docker con la imagen `httpd:2.4` (no se instala Apache en el sistema), en el puerto 8080 para no chocar con el 80 del entorno de DWES. `curl` y `openssl` para las pruebas.
 - Carpeta de ejercicios: `~/dev/daw/despliegue/ejercicios/ut02/`.
 - Cómo lo aplico: el `htdocs` de DWES lo sirve un Apache dentro de Docker (`php:8.0-apache`), la misma pieza. Cuando una página de DWES dé 403, mirar los permisos del usuario de Apache; cuando dé 404, el `DocumentRoot`; y para cualquier cambio de configuración, la rutina `httpd -t` y reinicio del contenedor.
