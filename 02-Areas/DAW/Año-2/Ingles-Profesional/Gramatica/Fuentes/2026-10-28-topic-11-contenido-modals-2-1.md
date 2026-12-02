@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 B Grammar
 
 EN obligation - must and have to Must and have to = it is essential or necessary: You must read the letter carefully.

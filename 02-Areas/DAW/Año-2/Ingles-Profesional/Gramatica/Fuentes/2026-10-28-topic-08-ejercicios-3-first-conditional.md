@@ -116,8 +116,6 @@ Examples cont. **Sentences Condition Outcome Explanation** • If they rehearse 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 ### Tip #2
 
 It is possible to have a **negative** verb in the _if clause_, the main clause, or both. The contraction of _will not_ is _won’t_. 
@@ -173,8 +171,6 @@ Circle the best answer.
 > [!warning] Maquetación en columnas
 > Esta parte de la página 4 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 a) will make b) ask b) makes c) asks c) make 
 
 7. If we go out tonight, 
@@ -199,15 +195,11 @@ First Conditional **Grammar Practice Worksheets**
 
 Fill in the blanks using the correct form of the verb provided. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. If Robert goes to bed late tonight, he will sleep in .<br>(go) (sleep in)<br>1. If he, he his bus.<br>(sleep in) (miss)<br>2. If he the bus, he late for work.<br>(miss) (be)<br>3. If he late for work, his boss angry.<br>(be) (be)<br>4. If Robert’s boss angry, he him.<br>(be) (fire)<br>5. If Robert his job, his girlfriend upset with him.<br>(lose) (get)<br>6. If Robert’s girlfriend upset again, she with him.<br>(get) (break up)<br>7. If she with him, he lonely.<br>(break up) (be)<br>8. If Robert lonely, he some friends.<br>(feel) (call)<br>9. If Robert his friends, they him to their party.<br>(call) (ask)<br>10. If Robert to the party, he too much beer.<br>(go) (drink)<br>11. If Robert too much beer, he a ride home.<br>(drink) (need)<br>12. If Robert a ride home, he stay until the end of the party.<br>(need) (have to)<br>13. If Robert until the end of the party, he home very late.<br>(stay) (get)<br>14. If Robert home late, he to bed late.<br>(get) (go)<br>And you know what  will happen  if Robert  goes  to bed late again!<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 5 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2018, Red River Press Inc. For use by ESL Library members only. **(INT / V E R S I ON 3.0)** 
 
@@ -289,15 +281,11 @@ First Conditional **Grammar Practice Worksheets**
 
 Fill in the blanks with the correct form of the verb provided. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. We won’t play tennis tomorrow if it rains .<br>(not/play) (rain)<br>1. She the children play in the house if they too much noise.<br>(let) (not/make)<br>2. If we, we our plane.<br>(not/hurry) (miss)<br>3. The bee you if you .<br>(not/sting) (not/move)<br>4. If you more loudly, no one you.<br>(not/speak) (hear)<br>5. We late if we the car.<br>(be) (not/take)<br>6. If it hot tomorrow, we to the beach.<br>(not/be) (not/go)<br>7. If you your umbrella, you wet.<br>(not/take) (get)<br>8. You your test if you harder.<br>(not/pass) (not/study)<br>9. If he a job soon, she him.<br>(not/find) (not/marry)<br>10. They you if you you’re sorry.<br>(not/forgive) (not/say)<br>11. The bank you money if you a good job.<br>(not/lend) (not/have)<br>12. If you your room, your mother you go to the movie tonight.<br>(not/clean) (not/let)<br>13. If you smoking, you sick.<br>(not/quit) (get)<br>14. You to sleep if you that horror movie.<br>(not/be able) (watch)<br>15. If you your alarm clock, you up on time.<br>(not/set) (not/wake)<br>16. You if you .<br>(not/improve) (not/practice)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 7 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2018, Red River Press Inc. For use by ESL Library members only. **(INT / V E R S I ON 3.0)** 
 
@@ -540,8 +528,6 @@ Students learn and practice the first conditional through writing and speaking a
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 12 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 **LEVEL:** Int 
 

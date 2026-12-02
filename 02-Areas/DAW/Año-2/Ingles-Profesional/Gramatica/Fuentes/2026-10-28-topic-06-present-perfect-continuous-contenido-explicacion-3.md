@@ -21,25 +21,17 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 _ESL resources for students & teachers_ 
 
-*[imagen no publicada]*
-
 # Present perfect continuous
 
 The present perfect continuous (also known as the present perfect progressive) is used to show that an action began in the past and has continued to the present. It is usually used to say how long that action has been in progress for, but it can also be used to say that an action has been taking place recently, or that the action has caused a noticeable result in the present. 
 
 ## How to form the present perfect continuous
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
 ## Actions that began in the past and continued to the present
 
 We use the present perfect continuous to say an action or activity began in the past and continued to the present. 
-
-*[imagen no publicada]*
 
 We can state the duration of this action using the preposition _for_ followed by a period of time: 
 
@@ -72,8 +64,6 @@ We can also use _all_ followed by a time word to show that the action has been i
 - ~~We~~ ~~’ve been visiting~~ ~~Rome twice in the last year.~~ We ’ve visited Rome twice in the last year. 
 
 - ~~They~~ ~~have been winning~~ ~~the cup seven times in the last 10 years.~~ They have won the cup seven times in the last 10 years. 
-
-*[imagen no publicada]*
 
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
@@ -117,8 +107,6 @@ We can use the present perfect continuous to show that a past action has caused 
 
 - _Your hands are filthy! What have you been doing? – I’ve been gardening._ 
 
-*[imagen no publicada]*
-
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
 ## Avoid the continuous with stative verbs
@@ -131,4 +119,3 @@ We don’t generally use stative verbs with continuous tenses. Stative verbs rep
 
 - ~~They~~ ~~have been belonging~~ ~~to this church for years.~~ They have belonged to this church for years. 
 
-*[imagen no publicada]*

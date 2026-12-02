@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-02-ejercicios-present-continuous-2.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # Present Continuous All Forms Exercise 2
 
 Make the present continuous. You can use the short form or the longer form. For example, 'she's' or 'she is'. 
@@ -42,15 +40,11 @@ Make the present continuous. You can use the short form or the longer form. For 
 
 ©  www.perfect-english-grammar.com May be freely copied for personal or classroom use. 
 
-*[imagen no publicada]*
-
 16. (I / take too much cake?) 
 
 ________________________________________________________________________ 17. (you / think?) ________________________________________________________________________ 18. (we / study this evening) ________________________________________________________________________ 19. (Lucy and Steve / play the piano) ________________________________________________________________________ 20. (Sarah / not / tell a story) ________________________________________________________________________ 
 
 ©  www.perfect-english-grammar.com May be freely copied for personal or classroom use. 
-
-*[imagen no publicada]*
 
 ## Answers
 

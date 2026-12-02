@@ -53,8 +53,6 @@ past participle:
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 **NOTE:** We use **has** in the 3rd person singular (he, she, it). 
 
 ## Present Perfect - Use
@@ -85,15 +83,9 @@ I **have been** to London recently. (no specific point of time) He **has not wri
 
 We use the Present Perfect for actions in the past which have a connection to the present. The time when these actions happened is not important. 
 
-*[imagen no publicada]*
-
 We use the Present Perfect for recently completed actions. 
 
-*[imagen no publicada]*
-
 We use the Present Perfect for actions beginning in the past and still continuing. 
-
-*[imagen no publicada]*
 
 ## Present Perfect –Indefinite time expressions
 
@@ -173,12 +165,7 @@ You will often find the past simple used with **definite time expressions** such
 
 We use the Simple Past when we talk about something which started and finished in the past. 
 
-*[imagen no publicada]*
-
 We use the Simple Past to describe a series of actions in the past. 
-
-*[imagen no publicada]*
 
 We use the Simple Past (red) together with the Past Progressive (grey). The action in the Simple Past interrupted the action in the Past Progressive (the one which was in progress). 
 
-*[imagen no publicada]*

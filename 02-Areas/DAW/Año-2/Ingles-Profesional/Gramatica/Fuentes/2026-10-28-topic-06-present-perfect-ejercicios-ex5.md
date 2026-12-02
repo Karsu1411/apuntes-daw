@@ -49,8 +49,6 @@ Nota que los verbos regulares (los que en pasado terminan en “ed”) son exact
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 La traducción de la primera oración sería: 
 
 **Él ha comido en un restaurante toda esta semana**. 
@@ -103,15 +101,11 @@ Examples:
 
 - Has alguna vez montado a caballo 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
  Have  you  ever eaten Chinese food?   Yes, I have /<br> Have  you  ever drunk   “Vodka”?  No, I haven``t<br> Have  you  ever eaten  “Japanese food”?<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 - **Have** you **ever climbed** a mountain? 
 
@@ -211,15 +205,11 @@ Example:
 
 **9. Hazel / not / empty the bin** 
 
-*[imagen no publicada]*
-
 ### Exercise 5
 
 ###### PRESENT PERFECT INTERROGATIVE
 
 **Write questions????????? in Present Perfect Simple.** 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 1. you / answer / the questionnaire.    Have you answered the questionnaire?<br>2. Jenny / lock / the door  ________________________________________?<br>3. Walter / call / us ________________________________________?<br>4. you / see / the picture ________________________________________?<br>5. your parents / get / the letter ________________________________________?<br>6. it / rain / a lot ________________________________________?<br>7.  they / done/ the homework ______________________________________?<br>8. Maureen / watch / the film  _________________________________________?<br>9.  Bob / read / many books ________________________________________?<br>10.   you /ever / be / to London ________________________________________?<br><!-- End of picture text -->
@@ -248,77 +238,43 @@ Example:
 
 ##### 1. Where is Brian?
 
-*[imagen no publicada]*
-
 - Boston 
 
-*[imagen no publicada]*
-
 - London 
-
-*[imagen no publicada]*
 
 - Paris 
 
 ##### 2. Why is he there?
 
-*[imagen no publicada]*
-
 - on holiday 
 
-*[imagen no publicada]*
-
 - on business 
-
-*[imagen no publicada]*
 
 - for a performance 
 
 ##### 3. Has he made the presentation yet?
 
-*[imagen no publicada]*
-
 - no 
 
-*[imagen no publicada]*
-
 - yes 
-
-*[imagen no publicada]*
 
 - doesn't say 
 
 ##### 4. When he is going to meet Frank?
 
-*[imagen no publicada]*
-
 - at 10 o'clock tomorrow morning 
 
-*[imagen no publicada]*
-
 - tomorrow afternoon 
-
-*[imagen no publicada]*
 
 - at 7 o'clock tomorrow evening 
 
 ##### 5. Why hasn't he visited any museums yet?
 
-*[imagen no publicada]*
-
 - He hasn't had time. 
-
-*[imagen no publicada]*
 
 - He doesn't want to visit any museums. 
 
-*[imagen no publicada]*
-
 - He thinks Boston is boring 
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 ##### Answer Key
 

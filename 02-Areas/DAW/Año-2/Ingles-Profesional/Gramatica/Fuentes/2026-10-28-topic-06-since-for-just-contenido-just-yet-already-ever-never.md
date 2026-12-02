@@ -25,12 +25,8 @@ Learn how to use **just**, **yet**, **already**, **ever**, and **never** in the 
 
 What Do These Words Mean? Key Points 'Just' means something happened very recently. 'Yet' is used for Use 'just' to talk about very recent actions negative statements and questions about actions that haven't I have just finished my homework. happened. 'Already' shows that something happened earlier than She has just arrived. expected. 'Ever' is used in questions to ask if something has Use 'yet' in negative sentences and questions happened at any time. 'Never' means something has not happened Have you finished your work yet? at any time. He hasn’t called me yet. Use 'already' to show something happened earlier than expected Why Is This Important? I have already seen that movie. Using 'just', 'yet', 'already', 'ever', and 'never' correctly in the They have already left. present perfect tense helps express time relationships clearly and Use 'ever' in questions to ask if something has happened before naturally in English. Have you ever traveled abroad? Has she ever tried sushi? Use 'never' in affirmative sentences to mean 'not at any time' I have never been to Japan. She has never seen snow. 
 
-*[imagen no publicada]*
-
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 ## Rules for Using Just, Yet, Already, Ever, Never in Present Perfect
 
@@ -48,8 +44,6 @@ Use 'ever' in questions to ask if something has happened before Have you ever tr
 
 The position of these words in a sentence is important for correct usage. 
 
-*[imagen no publicada]*
-
 'Just', 'already', and 'never' usually come before the main verb. 
 
 Correct: I have just finished my work. Incorrect: I have finished just my work. 
@@ -59,8 +53,6 @@ Correct: I have just finished my work. Incorrect: I have finished just my work.
 Incorrect: Have you yet done your homework? 
 
 **Example Tense Use** I have just finished my homework. Present Perfect 'Just' for very recent actions Have you finished your work yet? Present Perfect 'Yet' for questions I have already seen that movie. Present Perfect 'Already' for actions completed earlier than expected Have you ever traveled abroad? Present Perfect 'Ever' to ask if something has happened before 
-
-*[imagen no publicada]*
 
 ### Quick Examples
 

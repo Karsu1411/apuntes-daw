@@ -35,8 +35,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 - 6) I ……………… (not live) in this old house if I were rich. 
 
-*[imagen no publicada]*
-
 - 7) If the sun ……………… (go) down, it gets dark. 
 
 - 8) I ……………… (help) you if your homework is too difficult. 
@@ -58,8 +56,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 - 7 If I stay at home, 
 
 - 8 If he were a movie star, 
-
-*[imagen no publicada]*
 
 A I will watch TV. B he could go out. 
 
@@ -92,8 +88,6 @@ e. g. If I _<u>found</u>_ (find) those old photos, I will call you.
 - 6) If I ……………… (have) her number, I would call her immediately. 
 
 - 7) If you don‘t help your mum, she ……………… (not be) very happy. 
-
-*[imagen no publicada]*
 
 - 8) If it weren‘t so cold, I ……………… (go) out. 
 
@@ -131,4 +125,3 @@ e. g. If I _<u>found</u>_ (find) those old photos, I will call you.
 
 - 8) Would you be scared if you see a snake?................................................................................. 
 
-*[imagen no publicada]*

@@ -30,8 +30,6 @@ To have been+ main verb+ing Examples: I have been watching.       You have been 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 ## STRUCTURE
 
 ### AFFIRMATIVE SENTENCES
@@ -52,4 +50,3 @@ I’ve been studying English since 3<sup>rd</sup> grade.                        
 
 It has been snowing for days.                                                                         They haven’t been going to class lately. _Lleva nevando desde hace días.                                                                 No han estado yendo a clase últimamente._ 
 
-*[imagen no publicada]*

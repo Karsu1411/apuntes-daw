@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-since-for-just-ejercicios-ex-2.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # For and Since Exercise
 
 A Put the time expressions into the correct columns. 
@@ -69,13 +67,9 @@ B Fill the gaps with either for or since.
 
 - 20 He hasn't cleaned his fridge..................... last summer. 
 
-*[imagen no publicada]*
-
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2007 
 
 www.autoenglish.org 
-
-*[imagen no publicada]*
 
 Answers 
 
@@ -94,8 +88,6 @@ Answers
 - 18 She hasn't been to the disco for three weeks. 
 
 - 19 I haven't seen Susanne since my birthday. 20 He hasn't cleaned his fridge since last summer. 
-
-*[imagen no publicada]*
 
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2007 
 

@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-03-ejercicios-past-continuous-ejercicio-2.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 ## The Past Continuous Exercise
 
 # SUBJECT + WAS/WERE + VERB + ING I was sleeping
@@ -49,8 +47,6 @@ A Fill the gaps using the verb in brackets in the past continuous tense.
 
 12 We................................ all afternoon in the library. (revise) 
 
-*[imagen no publicada]*
-
 What you were doing when... something suddenly happened! 
 
 Past continuous � Past simple 
@@ -71,13 +67,9 @@ B Fill the gaps using the verb in brackets in the past continuous and past simpl
 
 - 07 The earthquake................................ (begin) when we................................ chess. (play) 
 
-*[imagen no publicada]*
-
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2007 
 
 www.autoenglish.org 
-
-*[imagen no publicada]*
 
 ### Answers
 
@@ -102,8 +94,6 @@ www.autoenglish.org
 - 5 The riots started (start) when the President was visiting the country. 
 
 - 6 Frank was picking (pick) his nose when the accident happened. 7 The earthquake began (begin) when we were playing chess. 
-
-*[imagen no publicada]*
 
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2007 
 

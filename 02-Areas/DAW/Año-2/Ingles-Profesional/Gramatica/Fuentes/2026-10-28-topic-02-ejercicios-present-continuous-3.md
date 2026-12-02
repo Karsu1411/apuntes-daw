@@ -21,8 +21,6 @@ Grammar Practice Worksheets✎
 
 Simple Present & Present Progressive 
 
-*[imagen no publicada]*
-
 # Present Progressive (Present Continuous) Tense
 
 **Choose the correct verb from the list below to complete the following sentences. Use the correct form of the present progressive tense.** 
@@ -52,15 +50,11 @@ Grammar Practice Worksheets✎
 
 Simple Present & Present Progressive 
 
-*[imagen no publicada]*
-
 # Present Progressive Tense – Negative and Affirmative
 
 **Choose the correct verb from the list below to complete the following sentences. First use the negative form, then the affirmative.** 
 
 **drink   /   go   /   wash   /   play   /   cook   /   study   /   listen   /   write smoke   /   drive   /   speak   /      watch** 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 Ex. Mary isn’t wearing a blue dress. She’s wearing a black dress.<br>1. Peter _______________________ mathematics. He _______________________ history.<br>2. The boys _______________________   soccer. They  _______________________ hockey.<br>3. I _______________________ coffee. I _______________________ tea.<br>4. She _____________________ a letter to her grandmother. She ____________________   a letter to her aunt.<br>5. We _______________________ a new car. We _______________________ a used car.<br>6. I _______________________ fish for dinner. I _______________________ steak.<br>7. She _______________________ sports on TV. She _______________________ a movie.<br>8. The tourists _______________________ Chinese. They _______________________ Japanese.<br>9. He _______________________ a cigarette. He _______________________ a pipe.<br>10. She _______________________ the dishes. She _______________________ the clothes.<br>11. They _______________________ to classical music. They _______________________ to rock music.<br>12. We _______________________ to Hawaii for our vacation. We _______________________ to Mexico.<br><!-- End of picture text -->

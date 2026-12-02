@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-05-ejercicios-future-simple-ejercicio-2-will.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 www.ispeakenglish.lk 
 
 **EXERCISES** <u>Simple Future Tense</u> 
@@ -65,8 +63,6 @@ www.ispeakenglish.lk
 
 - 20 I ______________ (give) up smoking! 
 
-*[imagen no publicada]*
-
 www.ispeakenglish.lk 
 
 ### Task 2 - Make the future simple negative
@@ -93,8 +89,6 @@ www.ispeakenglish.lk
 |8|___________________________ (the weather/be) like tomorrow?|
 |9|There's someone at the door ___________________________ (you/get) it?|
 |10|How ___________________________ (he/get) here?|
-
-*[imagen no publicada]*
 
 www.ispeakenglish.lk 
 
@@ -165,7 +159,5 @@ www.ispeakenglish.lk
 9. won’t snow 
 
 10. won’t wait 
-
-*[imagen no publicada]*
 
 www.ispeakenglish.lk

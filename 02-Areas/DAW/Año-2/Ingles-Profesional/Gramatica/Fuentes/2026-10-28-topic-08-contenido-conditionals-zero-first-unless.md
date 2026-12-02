@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 B Grammar
 
 E conditional sentences Conditional sentences have two parts, a condition and a result:

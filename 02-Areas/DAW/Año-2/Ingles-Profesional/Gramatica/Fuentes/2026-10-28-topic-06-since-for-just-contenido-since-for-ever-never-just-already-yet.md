@@ -111,12 +111,8 @@ The present tense with **For** refers to a period of time that extends into the 
 
 - In reality, we can use all verb tenses with **For**. 
 
-*[imagen no publicada]*
-
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 However, we don't use **For** with expressions such as **all day** or **all the time**. 
 

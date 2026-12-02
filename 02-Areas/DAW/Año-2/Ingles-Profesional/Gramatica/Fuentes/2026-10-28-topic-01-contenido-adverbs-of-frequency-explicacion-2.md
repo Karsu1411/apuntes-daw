@@ -21,8 +21,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 We use adverbs of frequency with the **present simple** to talk about how often something happens. 
 
-*[imagen no publicada]*
-
 <u>These are also known as</u> **<u>Adverbs of INDEFINITE frequency</u>** <u>as the exact frequency is not defined.</u> 
 
 ## Position
@@ -53,13 +51,9 @@ BUT we **cannot** use the following at the beginning of a sentence:
 
 Always, seldom, rarely, hardly, ever, never. 
 
-*[imagen no publicada]*
-
 In **negative sentences**, the adverb of frequency goes after the auxiliaries **don’t/doesn’t**: _We don’t_ **often** _go to bed late._ 
 
 _He doesn’t_ **always** _agree with me._ 
-
-*[imagen no publicada]*
 
 In **questions**, adverbs of frequency go after the subject. 
 
@@ -71,23 +65,13 @@ Never/hardly ever
 
 The adverbs **never** and **hardly ever** (=almost never) have a negative meaning, but they are used with a positive verb: 
 
-*[imagen no publicada]*
-
 _He_ **is never** _late._ 
-
-*[imagen no publicada]*
 
 _He_ **isn’t never** _late._ 
 
-*[imagen no publicada]*
-
 _They_ **hardly ever go** _to the library._ 
 
-*[imagen no publicada]*
-
 _They_ **don’t hardly ever go** _to the library._ 
-
-*[imagen no publicada]*
 
 Expressions of frequency 
 

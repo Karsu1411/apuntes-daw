@@ -133,17 +133,11 @@ Agatha Christie wrote this book.
 
 This book was written by Agatha Christie. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Leslie         took        this photograph         yesterday.<br>SUBJECT              ACTIVE VERB                          OBJECT                                    TIME COMPLEMENT<br>This photograph        was taken         by Leslie        yesterday.<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
                                                                 SUBJECT                                   PASSIVE VERB                           AGENT                            TIME COMPLEMENT<br><!-- End of picture text -->

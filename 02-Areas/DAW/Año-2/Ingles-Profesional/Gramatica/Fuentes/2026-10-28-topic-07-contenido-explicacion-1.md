@@ -45,15 +45,11 @@ We use comparative and superlative adjectives when we want to compare and contra
 
 **boring = more boring, the most boring surprised = more surprised, the most surprised afraid = more afraid, the most afraid famous = more famous, the most famous** 
 
-*[imagen no publicada]*
-
 - <u>.</u> 
 
 - * Three syllable adjectives and more 
 
 * **Adjectives with more than two syllables make the comparative and superlative adding more and the most before the adjective. interesting = more interesting, the most interesting expensive = more expensive, the most expensive intelligent = more intelligent, the most intelligent** 
-
-*[imagen no publicada]*
 
 - Irregular 
 

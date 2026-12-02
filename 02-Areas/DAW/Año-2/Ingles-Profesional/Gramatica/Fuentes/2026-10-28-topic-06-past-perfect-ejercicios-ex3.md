@@ -69,8 +69,6 @@ Past Perfect
 
 The past perfect is used for two actions that occurred at different times in the past. In a past perfect sentence, the first past action (further in the past) uses the _past perfect_, and the second past action (more recent) uses the _simple past_. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Past Perfect<br>6:00 pm 8:00 pm •  She  had eaten  dinner<br>1 2<br>by the time I called her.<br>Diagram<br>•  By the time I called her,<br>She ate dinner. I called her.<br>she  had eaten  dinner.<br>Form had + past participle<br>Function one past action happened before another past action<br>• by the time (Note that other time markers such as  yesterday, last, ago,<br>Time<br>• when already, just, still,  and  yet  are often additionally used.)<br>Markers<br>• before<br>• Everyone  had left  by the time I locked up.<br>• I  had  already  sent  email about the<br>missing stop sign before they fixed it.<br>Examples • By the time my girlfriend woke up, the movie  had ended .<br>•   Had  you already  heard  the news when I texted you?<br>• They couldn’t hand in their group project because<br>one member  hadn’t finished  her section yet.<br><!-- End of picture text -->
 
@@ -205,8 +203,6 @@ Write the past perfect tense of the verbs below the blanks.
 > [!warning] Maquetación en columnas
 > Esta parte de la página 5 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 - 8. The house was quiet when he got home. Everyone to bed several hours earlier. **(go)** 
 
 - 9. They got to school late yesterday. The bell already. **(ring)** 
@@ -339,16 +335,12 @@ Write your partner’s answers in the spaces below using the past perfect tense.
 
 2. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 3.<br><!-- End of picture text -->
 
 4. 
 
 5. 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 6.<br><!-- End of picture text -->
@@ -387,15 +379,11 @@ Past Perfect
 
 Complete the following sentences using the correct form and tense of the verb provided. Use the past perfect, present perfect, or simple past tense. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 didn’t get<br>Ex. Vicky to class on time yesterday.<br>(get)<br>arrived had started<br>By the time she, the class .<br>(arrive) (start)<br>1. I was disappointed when I at the party last night,<br>(arrive)<br>because most of my friends already home.<br>(go)<br>2. I never to France, but I would love to go.<br>(be)<br>3. I some friends to come for dinner last night,<br>(invite)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 11 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 but they couldn’t come because they already other plans. **(make)** 
 

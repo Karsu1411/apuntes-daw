@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 **PRACTICE EXERCISES:**
 
 ### Ask Joe questions. (Look at his answers before you write the questions.)

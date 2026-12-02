@@ -384,8 +384,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!warning] Maquetación en columnas
 > Esta parte de la página 5 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
    28. mustn’t 29. be able to 30. needn’t 
 
 ## H) Translate the following sentences into English.

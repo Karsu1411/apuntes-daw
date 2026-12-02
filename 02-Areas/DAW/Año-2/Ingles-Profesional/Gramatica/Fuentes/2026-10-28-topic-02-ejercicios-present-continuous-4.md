@@ -63,8 +63,6 @@ Present Progressive **Grammar Practice Worksheets**
 
 Look at the picture. Write 10 sentences using the present progressive tense. 
 
-*[imagen no publicada]*
-
 ### Ex. _The man is looking at his watch._
 
 1. 
@@ -99,8 +97,6 @@ Complete the sentences below with verbs from the Word List. Write the same prese
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 - Ex. Junko _<u>isn’t wearing</u>_ wearing a blue dress. _<u>She is wearing</u>_ a black dress. 1. Mohammed mathematics. He history. 2. The boys soccer. They hockey. 3. I coffee. I tea. 4. She a letter to her grandmother. She to her aunt. 5. We a new car. We a used car. 6. I fish for dinner. I steak. 7. She sports on TV. She a movie. 8. The tourists Chinese. They Japanese. 9. He a cigarette. He a pipe. 10. She the dishes. She her clothes. 11. They to classical music. They to rock music. 12. We to Hawaii for our vacation. We to Mexico. 13. It inside the house. It outside. 14. My daughter a bicycle. She a horse. 
 
@@ -223,8 +219,6 @@ Take turns choosing a card and **describing** your action to your partner. Do no
 ## B. Drawing
 
 For your last action card, do not speak. Draw the action in the box below. Your partner will try to guess the action. 
-
-*[imagen no publicada]*
 
 Copyright 2017, Red River Press Inc. For use by ESL Library members only. **(BEG – LOW INT / V E R S I O N 1.0)** 
 

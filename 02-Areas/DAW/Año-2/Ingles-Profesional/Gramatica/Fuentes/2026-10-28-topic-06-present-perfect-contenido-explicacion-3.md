@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 **PRESENT PERFECT**
 
 ### 9.1 The Present Perfect Tense—An Overview
@@ -48,8 +46,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 | There | **have** | **been** | many changes with personal computers. | |
 
 ## Página 2
-
-*[imagen no publicada]*
 
 ### 9.2 The Past Participle
 
@@ -81,8 +77,6 @@ Examples: We **have** a new car now. · We **had** an old car, but we sold it. �
 Examples: I **write** a composition once a week. · I **wrote** a composition yesterday. · I **have written** five compositions this semester.
 
 ## Página 3
-
-*[imagen no publicada]*
 
 **For the following verbs, the base form, past form, and past participle are all different.**
 
@@ -151,8 +145,6 @@ He's worked. = He *has* worked.
 
 ## Página 4
 
-*[imagen no publicada]*
-
 ### 9.4 Adding an Adverb
 
 | Subject | *has/have* | Adverb | Past Participle | Complement | Explanation |
@@ -187,8 +179,6 @@ Has Larry lived in the U.S. all his life? Yes, he has. (Not: *he's*)
 | Why | **haven't** | they | | **finished** | their degrees? |
 
 ## Página 5
-
-*[imagen no publicada]*
 
 ### 9.6 Continuation from Past to Present
 

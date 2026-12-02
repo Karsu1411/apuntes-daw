@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 **Be Going to or Will Exercise** 
 
-*[imagen no publicada]*
-
 |**Be Going To**|**Will**|
 |---|---|
 |**Uses**|**Uses**|
@@ -47,13 +45,9 @@ Number the use in the boxes and then fill the gaps with the verbs in brackets in
 |14|Oh no! I think I........................................... (sneeze)|
 |15|Fanny:I can't open this jar.<br>Leslie: Give it to me. I......................................... it. (do)|
 
-*[imagen no publicada]*
-
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2013 
 
 www.autoenglish.org 
-
-*[imagen no publicada]*
 
 # Answers
 
@@ -74,8 +68,6 @@ www.autoenglish.org
 - 9. 4 In the future people will bigger heads. (have) 
 
 - 10. 2 That glass is too near the edge. I think it’s going to fall. 11. 1 Next month I’m going to buy a DVD player.(buy) 12. 1 When are you going to have another party?(have) 13. 3 I've got to go to the dentist this morning. Will you come with me?(come) 14. 2 Oh no! I think I’m going to sneeze. (sneeze) 15. 3 Fanny:I can't open this jar. Leslie:Give it to me. I’ll do it. (do) 
-
-*[imagen no publicada]*
 
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2013 
 

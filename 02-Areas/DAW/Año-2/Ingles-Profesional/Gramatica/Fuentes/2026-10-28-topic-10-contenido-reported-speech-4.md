@@ -45,8 +45,6 @@ _“I’m ill”, she said._  _She said that she was ill._
 
 - B. **THIS / THESE** 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 1<br><!-- End of picture text -->
 
@@ -259,8 +257,6 @@ _He said, “If my children were older I would emigrate”._  _He said that i
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 5 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 ## SAY AND TELL AS INTRODUCTORY VERBS
 

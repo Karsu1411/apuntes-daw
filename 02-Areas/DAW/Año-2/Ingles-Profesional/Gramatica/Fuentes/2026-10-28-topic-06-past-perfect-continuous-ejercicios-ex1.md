@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-past-perfect-continuous-ejercicios-ex1.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # The Past Perfect Continuous Exercise
 
 ## He had been eating garlic
@@ -59,13 +57,9 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 - 8 I............................................. a latte in the Café New York, when I saw a famous actor walk past the window. (drink) 
 
-*[imagen no publicada]*
-
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2007 
 
 www.autoenglish.org 
-
-*[imagen no publicada]*
 
 ### Answers
 
@@ -94,8 +88,6 @@ www.autoenglish.org
 - 6 He had thinking about finding a new job for about a year before he finally got round to it. He´s happy now. 
 
 - 7 It was obvious from her outrageous behaviour that she had been drinking. 8 I was drinking a latte in the Café New York, when I saw a famous actor walk past the window. 
-
-*[imagen no publicada]*
 
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2007 
 

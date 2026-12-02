@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-01-ejercicios-present-simple-ejercicio-1.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # Present simple: affirmative, negative, questions.
 
 **Exercises.** 
@@ -26,10 +24,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 ## Use the present simple affirmative.
 
 1. I ________ (go) shopping with my brother. 2. We sometimes ________ (use) a dictionary in class. 3. My friends ________ (study) Italian at their school. 4. School ________ (finish) at three o´clock. 5.You ________ (live) near me. 6. He ________(like) rap music. 7. She ________ (do) her homework before dinner. 8. We ________ (play) tennis in school on Wednesday afternoon. 9. I ________ (watch) TV in the evening. 10. My mother ________ (teach) art. **Write the sentences in negative.** 1. I study French. _____________________________________________ 2. School finishes at two o´clock. _____________________________________________ 3. You copy from other students. _____________________________________________ 
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 ## 4. We think English is easy.
 
@@ -44,17 +38,9 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 |_____________________________________________<br>No, ___________________|
 |2. in / students / Do / the canteen /? / eat<br>_____________________________________________<br>Yes, ___________________|
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 3. to school / your brother / on Saturday /? / Does / go 
 
 _____________________________________________ No, ___________________ 4. live / near / Do / your friends / you /? _____________________________________________ Yes, ___________________ 5. at / school/ finish / Does / three o´clock /? _____________________________________________ No, ___________________ **Present simple.** 1. I _________ (play) tennis after school. 2. You _________ (start) school at nine o´clock. 3. We _________ (have) lunch at school. 4. They _________ (watch) TV after dinner. 5. She _________ (not get up) at seven o´clock. 6. We _________ (go) to bed at nine o´clock. 7. What time _________ I _________ (get) up? 8. What _________ she _________ (do) after school? 9. He _________ (play) football. 10. Susan _________ (go) to the cinema. 
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 |11. My mother ___|______ (start) work at half past seven.|
 |---|---|
@@ -79,15 +65,7 @@ _____________________________________________ No, ___________________ 4. live / 
 |4. Antonio ______|___ (play) computer games.|
 |5. Luis Miguel ____|_____ (not read) magazines.|
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 6. _________ María _________ (listen) to music? 7. _________ Beatriz _________ (tidy) her room? 8. My parents _________ (read) the newspaper. 9. When _________ your brother _________ (surf) the internet? 10. Who _________ you _________ (play) football with? 11. What _________ your sister _________ (do) on Saturday? 12. Blanca _________ (go) to a sleepover. 13. Isabel _________ (not phone) a friend. 14. I _________ (eat) a hamburger every weekend. 15. My Mum _________ (like) classical music. 16. I _________ (not eat) pizza. 17. I _________ (drink) water. 18. Gonzalo _________ (help) his friends with their homework. 19. Carlos _________ (make) people laugh. 20. Alan _________ (not like) talking to new people. 21. Chris _________ (do) the housework for her parents. 22. I _________ (want) to join Daniel´s fan club. 23. Isabel and I _________ (see) each other every week. 24. Linda _________ (wear) new clothes. 25. Derek and Sam _________ (wear) striped T-shirts. 
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 ## Present Simple.
 
@@ -115,12 +93,7 @@ _____________________________________________ No, ___________________ 4. live / 
 |21. _________ Sara _________ (read) in bed?|
 |22. _________ babies _________ (sleep) during the day?|
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 23. Eva _________ (try) not to disturb. 
 
 24. Eagles _________ (fly) high in the sky. 25. My sister _________ (cook) all our meals. 
 
-*[imagen no publicada]*

@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 ### UNIT 15 · I have done (present perfect 1)
 
 **A**
@@ -66,8 +64,6 @@ We use the present perfect for *an action in the past* with a result *now*:
 
 ## Página 2
 
-*[imagen no publicada]*
-
 ### EXERCISES · UNIT 15
 
 **15.1** Look at the pictures. What has happened? Choose from:
@@ -101,8 +97,6 @@ break · buy · decide · ~~finish~~ · forget · go · go · invite · see · n
 [39]
 
 ## Página 3
-
-*[imagen no publicada]*
 
 ### UNIT 16 · I've just ... I've already ... I haven't ... yet (present perfect 2)
 
@@ -161,8 +155,6 @@ You can use **yet** in *negative sentences* and *questions*. **Yet** is usually 
 
 ## Página 4
 
-*[imagen no publicada]*
-
 ### EXERCISES · UNIT 16
 
 **16.1** Write a sentence with **just** for each picture.
@@ -206,8 +198,6 @@ You can use **yet** in *negative sentences* and *questions*. **Yet** is usually 
 [41]
 ## Página 5
 
-*[imagen no publicada]*
-
 ### UNIT 17 · Have you ever ... ? (present perfect 3)
 
 **A**
@@ -249,8 +239,6 @@ Compare:
 [42] present perfect ⇒ UNITS 15–16, 18, 20 · present perfect and past simple ⇒ UNIT 20
 
 ## Página 6
-
-*[imagen no publicada]*
 
 ### EXERCISES · UNIT 17
 
@@ -309,8 +297,6 @@ Complements: all over the world · ~~many different jobs~~ · ten books · a lot
 
 ## Página 7
 
-*[imagen no publicada]*
-
 ### UNIT 18 · How long have you ... ? (present perfect 4)
 
 **A**
@@ -348,8 +334,6 @@ Compare **is** and **has been**:
 [44] **for** and **since** ⇒ UNITS 19, 97
 
 ## Página 8
-
-*[imagen no publicada]*
 
 ### EXERCISES · UNIT 18
 
@@ -402,8 +386,6 @@ for ten minutes · all day · all her life · ~~for ten years~~ · since he was 
 
 [45]
 ## Página 9
-
-*[imagen no publicada]*
 
 ### UNIT 19 · for · since · ago
 
@@ -463,8 +445,6 @@ Compare **ago** and **for**:
 
 ## Página 10
 
-*[imagen no publicada]*
-
 ### EXERCISES · UNIT 19
 
 **19.1** Write **for** or **since**.
@@ -521,8 +501,6 @@ Compare **ago** and **for**:
 
 ## Página 11
 
-*[imagen no publicada]*
-
 ### UNIT 20 · I have done (present perfect) and I did (past simple)
 
 **A**
@@ -562,8 +540,6 @@ Use the past simple to ask **When ... ?** or **What time ... ?**:
 [48] past simple ⇒ UNITS 11–12 · present perfect ⇒ UNITS 15–18
 
 ## Página 12
-
-*[imagen no publicada]*
 
 ### EXERCISES · UNIT 20
 

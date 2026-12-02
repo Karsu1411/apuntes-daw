@@ -21,8 +21,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 El "past perfect" hace referencia a un tiempo **anterior al pasado reciente**. Se emplea para señalar que **un evento ocurrió antes que otro** en el pasado. No importa cuál de los eventos se mencione primero, porque el tiempo verbal deja claro el orden temporal en que acontecieron. 
 
-*[imagen no publicada]*
-
 Se utiliza el _past perfect simple_ (en español pretérito pluscuamperfecto) para hechos que se produjeron antes de un momento determinado del pasado. En ciertas ocasiones podrá traducirse por el pretérito anterior español. 
 
 Little Miss Muffet sat on her bench after she had made some porridge(quaker). 
@@ -30,8 +28,6 @@ Little Miss Muffet sat on her bench after she had made some porridge(quaker).
 She <u>had not eaten</u> much of her porridge when a spider frightened her away. 
 
 If the spider had not frightened her, she would have finished her porridge sitting on her bench. 
-
-*[imagen no publicada]*
 
 English Teacher: Miriam Sheen Cuba 
 
@@ -115,8 +111,6 @@ English Teacher: Miriam Sheen Cuba
 ### NOTA:
 
 Los indicadores del _past perfect_ coinciden en parte con los del _present perfect_. Sin embargo, existe una diferencia sustancial, y es que en el caso del _past perfect_ estos hacen referencia al pasado y no al presente. 
-
-*[imagen no publicada]*
 
 #### RECUPERADO DE:
 

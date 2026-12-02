@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 **ENGLISH GRAMMAR Present Continuous** 
 
-*[imagen no publicada]*
-
 # P R E S E N T C O N T I N U O U S
 
 # F O R M
@@ -66,15 +64,11 @@ Contraction: **are not = aren´t is not = isn´t**
 
 **ENGLISH GRAMMAR Present Continuous** 
 
-*[imagen no publicada]*
-
 # U S E
 
 We use the present continuous: 
 
 To talk about things that are happening now, at the moment we speak. 
-
-*[imagen no publicada]*
 
 A: _What are you doing?_ 
 
@@ -83,8 +77,6 @@ _B: I´m writing an e-mail._
 _We´re leaving now. Goodbye. The bus is coming._ 
 
 - To talk about things that are happening now, but not exactly at the moment we speak. 
-
-*[imagen no publicada]*
 
 - _My brother is looking for a job at the moment._ 
 
@@ -112,19 +104,13 @@ _I_ _~~am liking~~ tennis > I like tennis._ _~~Are you knowing~~ Maria? > Do you
 
 **ENGLISH GRAMMAR Present Continuous** 
 
-*[imagen no publicada]*
-
 # S P E L L I N G R U L E S
 
 **<u>.</u>** With most verbs we add **-ing** 
 
-*[imagen no publicada]*
-
 _go > going play > playing work > working_ 
 
 If the verb ends in **consonant + -e** we delete the **-e** and add **-ing**. 
-
-*[imagen no publicada]*
 
 _come > coming          live > living move > moving          have > having_ 
 
@@ -132,13 +118,9 @@ _*_ <u>Exception:</u> _be > being_
 
 <u>.</u> If the verb ends in **-ie**, we change **-ie** to **-ying** 
 
-*[imagen no publicada]*
-
 _die > dying lie > lying_ 
 
 If the verb ends in **one vowel + one consonant** ,we double the consonant. 
-
-*[imagen no publicada]*
 
 _get > getting run > running shop > shopping sit > sitting put > putting_ 
 

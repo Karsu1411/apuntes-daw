@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 1
@@ -48,8 +46,6 @@ Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW I
 
 ## Página 2
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 1 cont.
@@ -76,8 +72,6 @@ Ex. My friend *won't go* (go, not) to the doctor's next week because she is feel
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 6
 
 ## Página 3
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -114,8 +108,6 @@ A: Awesome!
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 7
 
 ## Página 4
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -156,8 +148,6 @@ Ex. We have a math exam in three days. We *'re going to study* very hard for it.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 8
 ## Página 5
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 4
@@ -182,8 +172,6 @@ Ex. She has a bad toothache.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 9
 
 ## Página 6
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -218,8 +206,6 @@ Now write down one interesting goal from each member of your group.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 10
 
 ## Página 7
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -257,8 +243,6 @@ Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW I
 
 ## Página 8
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 6 cont.
@@ -294,8 +278,6 @@ Write six future questions to ask your partner using *will*, *be going to*, and 
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 12
 ## Página 9
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 6 cont.
@@ -320,8 +302,6 @@ Ex. I'm going to buy a new car.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 13
 
 ## Página 10
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -357,8 +337,6 @@ Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW I
 
 ## Página 11
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 7 (Student B)
@@ -393,8 +371,6 @@ Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW I
 
 ## Página 12
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 8
@@ -426,8 +402,6 @@ Ex. 2. Next summer, she *'s going to go* to Japan.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 16
 ## Página 13
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 8 cont.
@@ -449,8 +423,6 @@ ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 17
 
 ## Página 14
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -488,8 +460,6 @@ Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW I
 
 ## Página 15
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 10
@@ -519,8 +489,6 @@ Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW I
 
 ## Página 16
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Exercise 10 cont.
@@ -536,8 +504,6 @@ ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 20
 ## Página 17
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -563,8 +529,6 @@ Interview your classmates. Walk around the class and find someone...
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 21
 
 ## Página 18
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -598,8 +562,6 @@ Circle the correct answer.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 22
 
 ## Página 19
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -674,8 +636,6 @@ Answers will vary.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 23
 
 ## Página 20
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -764,8 +724,6 @@ C. PAIR WORK 2 — Answers will vary.
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 24
 
 ## Página 21
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 

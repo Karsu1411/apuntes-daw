@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 B Grammar
 
 E Reporting what someone said After a reporting verb like said, we usually change the tenses.

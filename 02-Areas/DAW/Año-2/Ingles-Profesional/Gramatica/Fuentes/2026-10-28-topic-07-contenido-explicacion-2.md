@@ -239,12 +239,9 @@ For instance, the two sentences in each of the following pairs have the same mea
 
 **<u>Formal:</u>** Arnold is less confident **than** Charles is. **<u>Informal</u>** <u>: Arnold is</u> **not as** <u>confident</u> **as** Charles is. 
 
-*[imagen no publicada]*
-
 Look at these two sentences ,they have similar meanings. e.g. This chair is **not as** <u>soft</u> **as** that one. This chair is harder **than** that one. 
 
 He is **not as** <u>old</u> **as** his sister. 
 
 He is younger **than** his sister. 
 
-*[imagen no publicada]*

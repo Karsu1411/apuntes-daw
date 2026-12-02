@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-present-perfect-continuous-contenido-explicacion-2.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # When should we use the Present Perfect Continuous?
 
 ## Unfinished actions
@@ -58,8 +56,6 @@ This is very similar to the use of the present continuous for temporary habits a
 - It's been raining, so the pavement is wet. 
 
 ©www.perfect-english-grammar.com May be freely copied for personal or classroom use. 
-
-*[imagen no publicada]*
 
 The present perfect simple has a very similar use, which focuses on the result of the action, whereas the present perfect continuous focuses on the action itself. See my page about the difference between the present perfect simple and the present perfect continuous for more explanation. 
 

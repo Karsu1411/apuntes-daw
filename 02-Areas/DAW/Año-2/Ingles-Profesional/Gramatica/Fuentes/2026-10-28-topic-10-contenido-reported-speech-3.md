@@ -85,8 +85,6 @@ Estilo Directo: “ **<u>Yo</u>** vivo en esta calle”, dijo Mary Estilo Indire
 > [!warning] Maquetación en columnas
 > Esta parte de la página 2 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 ### REPORTING VERBS
 
 Estos verbos introducen el estilo indirecto y siempre se conjugan en pasado simple. 
@@ -181,8 +179,6 @@ Estilo Directo: ¿Qué tienes en tu bolsa? Él me dijo Estilo Indirecto: Él me 
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 5 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Estilo Directo: “¿Dónde vives? dije a John Estilo Indirecto: Pregunté a John que dónde vivía él Direct Speech: “Where do **you** live?” I **said to** John Reported Speech: I **<u>asked</u>** John ~~that~~ where **he** lived 
 

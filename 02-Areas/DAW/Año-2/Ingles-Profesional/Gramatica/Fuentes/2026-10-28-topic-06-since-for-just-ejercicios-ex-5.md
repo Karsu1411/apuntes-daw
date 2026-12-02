@@ -19,14 +19,10 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 # NAME: ________________________ DATE: ________________________ GRAMMAR WORKSHEET FOR and SINCE
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 FOR  SINCE<br>She has been working for two hours.  She has been working since ten o’clock.<br> Complete the sentences below with ‘for or ‘since’.<br>  1.   I’ve been working at this company ____________five years.<br>2.   That restaurant has been open __________ this morning.<br>3.   Kate has lived here __________ 2012.<br>4.   It has been raining __________ a long time.<br>5.   The TV has been on __________ five o’clock.<br>6.   I have wanted to be a doctor __________ I was a kid.<br>  7.   Sam has studied at this college __________ only a week.<br>  8.   The telephone has been ringing __________ a few minutes.<br>9.   Maria and Eduardo have been married __________ three months.<br>10.   My uncle has been in the hospital __________ last Tuesday.<br>11.   Dinosaurs have been extinct __________ 65 million years.<br>12.   I’ve had this job __________ June.<br>13.   I haven’t seen my friend __________ last week.<br>14.   We’ve been waiting for our flight __________ an hour.<br>15.   Stewart hasn’t eaten any junk food __________ several months.<br><!-- End of picture text -->
 
 _Permission granted to reproduce for classroom use.  © www.allthingsgrammar.com_ 
-
-*[imagen no publicada]*
 
 ### GRAMMAR WORKSHEET ALL Things Grammar
 
@@ -51,8 +47,6 @@ _Permission granted to reproduce for classroom use.  © www.allthingsgrammar.com
    **14.** for 
 
 **6.** since 
-
-*[imagen no publicada]*
 
 **7.** for **15.** for 
 

@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-present-perfect-ejercicios-ex2.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # Present Perfect Mixed Exercise 1
 
 Make the present perfect: positive, negative or question. 
@@ -41,8 +39,6 @@ Make the present perfect: positive, negative or question.
 
 © www.perfect-english-grammar.com May be freely copied for personal or classroom use. 
 
-*[imagen no publicada]*
-
 |15.|(he / hurt his leg)|
 |---|---|
 |16.|_____________________________________________________________________<br> (she / leave her phone in a taxi)|
@@ -52,8 +48,6 @@ Make the present perfect: positive, negative or question.
 |20.|_____________________________________________________________________<br> (she / go / to the library)<br>_____________________________________________________________________|
 
 © www.perfect-english-grammar.com May be freely copied for personal or classroom use. 
-
-*[imagen no publicada]*
 
 ## Answers
 

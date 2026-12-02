@@ -253,8 +253,6 @@ _________________________________________________________ ______________________
 > [!warning] Maquetación en columnas
 > Esta parte de la página 6 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 ### Writing Assignment:
 
 Write a paragraph explaining what you have and haven't done today. 
@@ -389,8 +387,6 @@ __I have made the beds._____________________________________
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 8 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 - \[3] -have students write in a paragraph form about what they have and haven't done today. -make sure they have a good topic sentence to  begin the paragraph and use linking words within the text. 
 

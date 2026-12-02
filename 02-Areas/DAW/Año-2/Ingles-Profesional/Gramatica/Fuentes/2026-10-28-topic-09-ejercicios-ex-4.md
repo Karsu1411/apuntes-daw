@@ -79,15 +79,11 @@ In an active sentence, the subject is the **doer** of the verb (= _does_ the act
 
 #### ACTIVE
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 ACTIVE<br>The students ate the pizza.<br>(doer) (action) (recipient)<br>PASSIVE<br>The pizza was eaten by the students.<br>(recipient) (action) (doer)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 2 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 ### B. Use
 
@@ -234,15 +230,11 @@ Passive
 
 Using the passive voice, complete the following sentences with the correct tense of the verb provided. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. Dinner is being served now.<br>(serve)<br>1. My car is at the service station. It right now.<br>(repair)<br>2. Dinner at 7:00 last night.<br>(serve)<br>3. Your check already in the bank.<br>(deposit)<br>4. The newspaper before 6:00 am every day.<br>(deliver)<br>5. The book in 1950.<br>(publish)<br>6. The patient by a surgeon tomorrow.<br>(examine)<br>7. The question at our next meeting.<br>(discuss)<br>8. Twenty new workers last month.<br>(hire)<br>9. These library books already .<br>(return)<br>10. Hundreds of people in the train accident last week.<br>(injure)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 7 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. **(INT – HIGH INT / V E R S I O N 2.0)** 
 
@@ -386,8 +378,6 @@ Passive
 
 #### PAIR WORK
 
-### Example
-
 ### A. Services
 
 Imagine you are getting your car serviced. Now imagine your partner is calling you on the phone. Give him or her an update on the services you requested using the present perfect passive. Then fill in your partner’s information. 
@@ -416,8 +406,6 @@ Passive
 ## Exercise 8 (Student B)
 
 #### PAIR WORK
-
-### Example
 
 ### A. Services
 

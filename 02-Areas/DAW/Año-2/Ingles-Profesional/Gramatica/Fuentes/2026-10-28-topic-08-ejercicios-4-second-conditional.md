@@ -164,8 +164,6 @@ Circle the best answer.
 > [!warning] Maquetación en columnas
 > Esta parte de la página 4 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 - a) did if she so tired. 
 
 - b) does c) will do a) wasn’t b) was 
@@ -194,24 +192,16 @@ Second Conditional **Grammar Practice Worksheets**
 
 Complete the following sentences using the correct form of the verbs provided. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. Frank is always tired. If he went to bed earlier every night,<br>(go)<br>he would feel much better.<br>(feel)<br>1. It’s Monday today, but if it Saturday, I to the beach.<br>(be) (go)<br>2. I don’t have any money now, but if I some, I it to you.<br>(have) (lend)<br>3. I have to work tomorrow, but if I free, I shopping with you.<br>(be) (go)<br>4. Amy can only speak one language, but if she two languages,<br>(can speak)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 5 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 she for a job at the Multicultural Center. **(apply)** 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 5. Sue doesn’t know how to knit. If she how to knit,<br>(know)<br>she a sweater for you for your birthday.<br>(make)<br>6. I don’t own a pair of skis. If I skis, I skiing with you.<br>(have) (go)<br>7. We are not going to buy that house, but if it a little cheaper,<br>(be)<br>we it.<br>(buy)<br><!-- End of picture text -->
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 8. He fails his exams because he gets so nervous. If he, he .<br>(relax) (pass)<br>9. John has a lot of car accidents. If he more carefully,<br>(drive)<br>he fewer accidents.<br>(have)<br>10. Robert smokes a lot. If he smoking, his cough better.<br>(quit) (get)<br><!-- End of picture text -->
@@ -418,15 +408,11 @@ Second Conditional **Grammar Practice Worksheets**
 
 Complete the following sentences with the correct tense of the verbs provided. Use contractions whenever possible. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. I ‘d buy that computer if it weren’t so expensive.<br>(buy) (be, not)<br>1. If I you, I to that restaurant. The food is terrible.<br>(be) (go, not)<br>2. She at work today if she such a bad headache.<br>(be) (have, not)<br>3. If he to bed so late every night, he so tired every day.<br>(go, not) (be, not)<br>4. If you so far away from me, I you every weekend.<br>(live, not) (visit)<br>5. Sophia Andrew if she him.<br>(marry, not) (love, not)<br>6. Maya to the party if her baby sick.<br>(go) (be, not)<br>7. I the bus to school if I closer.<br>(take, not) (live)<br>8. If I coffee in the evening, I to sleep.<br>(drink) (be able, not)<br>9. If I such a bad cold, I in bed now.<br>(have, not) (be, not)<br>10. If you your sales receipt, the store you your money back.<br>(have, not) (give, not)<br>11. If you the taxi driver a tip, he angry.<br>(give, not) (be)<br>12. If I to work tonight, I to the football game with you.<br>(have, not) (go)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 10 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. **(INT / V E R S I O N 2.2)** 
 
@@ -528,8 +514,6 @@ Complete this review of the first conditional, second conditional, hope, and wis
 > [!warning] Maquetación en columnas
 > Esta parte de la página 14 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. **(INT / V E R S I O N 2.2)** 
 
 Second Conditional **Grammar Practice Worksheets** 
@@ -570,8 +554,6 @@ Students learn and practice the second conditional through writing and speaking 
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 15 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 ### Exercise 5
 
@@ -715,8 +697,6 @@ This lesson shows the American spelling of the words Traveling, Center, Neighbor
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 16 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 ### Exercise 11
 

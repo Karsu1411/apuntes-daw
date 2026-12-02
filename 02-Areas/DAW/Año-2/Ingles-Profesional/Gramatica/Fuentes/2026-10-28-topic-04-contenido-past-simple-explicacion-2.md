@@ -48,8 +48,6 @@ Add -ed to the regular verb. look - look **ed**, watch - watch **ed**, Some verb
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 |**Verb ending in...**|**Add...**|**Example**|
 |---|---|---|
 |-e|only add -**d**|live - live**d**<br>date - date**d**|
@@ -74,8 +72,6 @@ cook - cook **ed**, play - play **ed**, wash - wash **ed -e** at the end of the 
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 2 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 # 6. Simple past irregular (not regular) verbs
 
@@ -141,8 +137,6 @@ She was in London. **Was** she in London? They were at the station. **Were** the
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 # 11. Simple past negative
 

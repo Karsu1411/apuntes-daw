@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-03-contenido-past-continuous-explicacion-2.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # When should we use the Past Continuous (also called the Past Progressive)?
 
 1. An action in the past which overlaps another action or a time. The action in the past continuous starts before and often continues after the other shorter action or time. 

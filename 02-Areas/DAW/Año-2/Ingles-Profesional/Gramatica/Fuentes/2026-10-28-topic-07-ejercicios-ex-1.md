@@ -114,8 +114,6 @@ a. old older f. good <u>better</u> b. strong stronger g. large larger more serio
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 ## 3. Complete the sentences with a superlative:
 
    - a. This building is very old. It’s the oldest building in Bari. 
@@ -178,8 +176,6 @@ a. old older f. good <u>better</u> b. strong stronger g. large larger more serio
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 4 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 - d. He is ______________________ (happy) now than he was last year.happier 
 

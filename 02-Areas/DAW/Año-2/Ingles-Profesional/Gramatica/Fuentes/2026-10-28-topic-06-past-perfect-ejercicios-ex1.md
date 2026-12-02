@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-past-perfect-ejercicios-ex1.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # PAST PERFECT
 
 ## Exercise 1:
@@ -31,11 +29,7 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 1. When their mum _______________ (come) home last night, the children _______________ (eat) their dinner. 2. Yesterday I _______________ (see) a woman who _______________ (be) at school with my grandfather. Isn't it strange? 3. It started to rain and I _______________ (remember) that I _______________ (forget) to close my bedroom window. 4. I _______________ (find) a book that I ______ never _______________ (read) 5. We _______________ (try) to change the  plane tickets but it was too late they ______ already ___________ (edit) the boarding pass. 6. I _______________ (think) I _______________ (met) this girl before. 
 
-*[imagen no publicada]*
-
 © W. B. F. L. - <u>www.ispilledthebeans.com</u> - 
-
-*[imagen no publicada]*
 
 # PAST PERFECT
 
@@ -82,7 +76,5 @@ things but there wasn't enough time. I'll have to come back.
 5. When he _had finished / finished_ his dinner he _sat down / had sat down_ to watch TV. 
 
 6. It _was / had been_ a film I _didn't see / hadn't seen_ before. 
-
-*[imagen no publicada]*
 
 © W. B. F. L. - <u>www.ispilledthebeans.com</u> -

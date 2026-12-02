@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-present-perfect-continuous-ejercicios-ex1.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # Present Perfect Continuous Positive and Negative
 
 Make the present perfect continuous positive or negative. 
@@ -41,8 +39,6 @@ Make the present perfect continuous positive or negative.
 
 © www.perfect-english-grammar.com May be freely copied for personal or classroom use. 
 
-*[imagen no publicada]*
-
 |15. (they / not / live here for very long)|
 |---|
 |________________________________________________________________________<br>16. (it / not / snow)|
@@ -52,8 +48,6 @@ Make the present perfect continuous positive or negative.
 |_______________________________________________________________________<br>20. (they / not / watch TV much recently)<br>________________________________________________________________________|
 
 © www.perfect-english-grammar.com May be freely copied for personal or classroom use. 
-
-*[imagen no publicada]*
 
 ## Answers
 

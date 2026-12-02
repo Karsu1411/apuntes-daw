@@ -21,25 +21,17 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 _ESL resources for students & teachers_ 
 
-*[imagen no publicada]*
-
 # Past perfect continuous
 
 The past perfect continuous (also known as the past perfect progressive) is used to show that an action began in the past and continued to another time in the past. It is usually used to say how long that action had been in progress for, but it can also be used to say that an action caused a noticeable result in the past. This explanation also includes the difference between the past perfect and the past perfect continuous. 
 
 ## How to form the past perfect continuous
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
 ## Actions that were in progress before another time in the past
 
 We use the past perfect continuous to say an action or activity was in progress before another time in the past. If the past time is not known by the other person, we can state this using completed times in the past or with a time clause using the simple past. This is slightly different to the past continuous, which is used to show an action in progress _at_ the specific time in the past, rather than _before_ it. 
-
-*[imagen no publicada]*
 
 The past perfect continuous is often used to state the duration of a past action was in progress 
 
@@ -74,8 +66,6 @@ before another time in the past. To state the duration, we can use _for_, _since
 - My company had been making a lot of money before the covid pandemic began. (the company was still making a lot of money up to the point when the covid pandemic began) 
 
 - My company had made a lot of money before the covid pandemic began. (the company had already made a lot of money before the covid pandemic began) 
-
-*[imagen no publicada]*
 
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
@@ -113,4 +103,3 @@ We don’t use any continuous tenses when we are talking about states:
 
 - ~~They~~ ~~had been belonging~~ ~~to that church for two years before it closed.~~ They had belonged to that church for two years before it closed. 
 
-*[imagen no publicada]*

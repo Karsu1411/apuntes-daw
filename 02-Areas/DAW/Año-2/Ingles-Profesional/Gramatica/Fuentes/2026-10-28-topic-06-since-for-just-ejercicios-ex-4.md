@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-since-for-just-ejercicios-ex-4.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # PRESENT PERFECT TENSE: EVER, NEVER, ALREADY, YET, AND JUST
 
 ## A: Follow the example and do the same using ALREADY:
@@ -55,8 +53,6 @@ Example: She has been in the shop. (buy anything)
 
 VY_22_INOVACE_OYI14 
 
-*[imagen no publicada]*
-
 ## C: Fill in the blanks with ALREADY or YET:
 
 1. He hasn’t called us ………………………………. 
@@ -87,8 +83,6 @@ Example: he / go out
 
 VY_22_INOVACE_OYI14 
 
-*[imagen no publicada]*
-
 ## E: Complete the sentences with ‘ever / never’
 
 1. Have you __________ eaten lobster? 
@@ -110,8 +104,6 @@ VY_22_INOVACE_OYI14
 > >>http://www.vipingilizce.com/wp-content/uploads/2011/03/worksheets.pdf<< 27. 3. 2013 
 
 VY_22_INOVACE_OYI14 
-
-*[imagen no publicada]*
 
 ## A
 

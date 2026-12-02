@@ -236,15 +236,11 @@ Third Conditional **Grammar Practice Worksheets**
 
 Complete the following sentences using the correct form of the verbs provided. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. Monique failed her history test, but if she had studied harder, she would have passed .<br>(study) (pass)<br>1. Kevin caught the bus on time, but if he it,<br>(miss)<br>he late for his appointment.<br>(be)<br>2. Juan didn’t write to me when he was on vacation, but if he my address,<br>(know)<br>he me a postcard.<br>(send)<br>3. We didn’t buy the car because it was too expensive, but we it<br>(buy)<br>if it a little cheaper .<br>(be)<br>4. They didn’t go to her party, but if she them, they .<br>(invite) (go)<br>5. I didn’t know that Lee was in the hospital last week.<br>If I, I him.<br>(know) (visit)<br>6. It was cold earlier, but we to the beach if it warmer.<br>(go) (be)<br>7. I felt a little sick last night. I to the movies if I better.<br>(go) (feel)<br>8. Hiroku didn’t understand the homework. If he to the teacher’s instructions,<br>(listen)<br>he what to do.<br>(know)<br>9. I’m sorry I was late. I forgot to set my alarm clock last night. I<br>(get)<br>to the meeting on time if the alarm clock .<br>(ring)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 6 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2020, Red River Press Inc. For use by ESL Library members only. **(INT – HIGH INT / V E R S I O N 2.1)** 
 
@@ -615,17 +611,11 @@ Third Conditional
 
 Complete the following sentences with the correct form of the verbs provided. Check for time markers and the tenses of other verbs in context to help you decide if you need the first, second, or third conditional. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. If it rains next Saturday, I will stay home.<br>(stay)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 17 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 1. I to the movies with you last week if I sick.<br>(go) (not/be)<br><!-- End of picture text -->
@@ -638,16 +628,12 @@ Ex. If it rains next Saturday, I will stay home.<br>(stay)<br><!-- End of pictur
 
    - I your reservation. You should go somewhere else. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 (cancel)<br><!-- End of picture text -->
 
 5. It’s raining now, but if it sunny, I for a long walk. **(be) (go)** 
 
 6. It rained all day yesterday, but if it sunny, 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 (be)<br><!-- End of picture text -->
@@ -656,14 +642,10 @@ Ex. If it rains next Saturday, I will stay home.<br>(stay)<br><!-- End of pictur
 
 7. I just remembered that you are coming home tomorrow night. I 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 (pick)<br><!-- End of picture text -->
 
 you up at the airport if you what time your flight arrives. 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 (tell)<br><!-- End of picture text -->
@@ -673,8 +655,6 @@ you up at the airport if you what time your flight arrives.
    - I probably it. I’ll have to do it today. **(finish)** 
 
 9. I have to go to the store tomorrow. If you me what you need, 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 (tell)<br><!-- End of picture text -->
@@ -697,8 +677,6 @@ I about it and I it last night. **(know) (do)** 13. The forecast is calling for 
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 18 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 that you were going through such a hard time. Why didn’t you tell me? 
 
@@ -1031,8 +1009,6 @@ Put students into small groups or pairs. You may wish to set a time limit (e.g.,
 Cut up the sentence halves from page 24 and hand out one clause to each student. (If you have a small class, you could hand out more than one strip to each student or do the activity twice.) Have the students search the room for the matching clause (note that there may be more than one possibility in some cases —you can accept any logical, reasonable match). When students think they have found their match, check that they have formed a logical sentence with the appropriate verb tenses. 
 
 ### Exercise 15
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 1. c 3. b 5. c 7. c 9. b<br>2. b 4. c 6. a 8. a 10. b<br><!-- End of picture text -->

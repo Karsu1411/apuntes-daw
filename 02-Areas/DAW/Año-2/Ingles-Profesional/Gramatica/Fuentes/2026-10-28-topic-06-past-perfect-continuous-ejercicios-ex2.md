@@ -21,8 +21,6 @@ Intermediate
 
 # Homework Past Perfect Continuous
 
-*[imagen no publicada]*
-
 ## A. Complete the sentences by putting the verbs in the Past Perfect Continuous form.
 
 1. We ………………………………………………… driving long when our car suddenly broke down. (not / drive) 
@@ -63,15 +61,11 @@ Intermediate
 
 **More on this topic at: eclub.to/ppc** 
 
-*[imagen no publicada]*
-
 A freely photocopiable EnglishClub printable © englishclub.com. Download at englishclub.com/homework 
 
 Intermediate 
 
 # Homework answers Past Perfect Continuous
-
-*[imagen no publicada]*
 
 ## Exercise A
 

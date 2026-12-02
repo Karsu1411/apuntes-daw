@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 Grammar Practice Worksheets✎ 
 
-*[imagen no publicada]*
-
 Comparatives & Superlatives 
 
 # Comparatives and Superlatives of Adjectives
@@ -58,8 +56,6 @@ Grammar Practice Worksheets✎
 
 Comparatives & Superlatives 
 
-*[imagen no publicada]*
-
 # The Comparative Form of Adjectives
 
 **Complete the following sentences with the correct comparative form of the words listed below.** 
@@ -83,15 +79,11 @@ Comparatives & Superlatives
 |15. The store is having a great sale today.  Most televisions are 25% _____________________ than they were<br>yesterday.|
 |16. The doctor told me that I can go back to work if I feel ______________________ tomorrow.|
 
-*[imagen no publicada]*
-
 2 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
 
 Comparatives & Superlatives 
-
-*[imagen no publicada]*
 
 # Comparatives Using as….as
 
@@ -123,13 +115,9 @@ Comparatives & Superlatives
 
 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
-*[imagen no publicada]*
-
 Grammar Practice Worksheets✎ 
 
 Comparatives & Superlatives 
-
-*[imagen no publicada]*
 
 # The Superlative Form of Adjectives
 
@@ -165,15 +153,11 @@ funny    high      delicious   easy      cold       boring      lucky      smart
 
 16. I was afraid to turn off the lights last night. That was  _____________________________________ show I’ve ever watched. 
 
-*[imagen no publicada]*
-
 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
 
 Comparatives & Superlatives 
-
-*[imagen no publicada]*
 
 # The Superlative Form of Adjectives
 
@@ -215,21 +199,15 @@ ________________________________________________________________________________
 
 **a separate piece of paper.** 
 
-*[imagen no publicada]*
-
 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
 
 Comparatives & Superlatives 
 
-*[imagen no publicada]*
-
 # Comparatives and Superlatives of Adverbs
 
 ## A. Write the comparative and superlative forms of the adverbs below.
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 Adverb  Comparative   Superlative<br>Ex. fast      faster  the fastest<br>1. hard   ___________________  ___________________<br>2. carefully  ___________________  ___________________<br>3. early  ___________________  ___________________<br>4. quickly  ___________________  ___________________<br>5. slowly  ___________________  ___________________<br>6. beautifully   ___________________  ___________________<br>7. well   ___________________  ___________________<br>8. clearly  ___________________  ___________________<br>9. late   ___________________  ___________________<br>10. far   ___________________  ___________________<br>11. badly  ___________________  ___________________<br>12. fluently  ___________________  ___________________<br><!-- End of picture text -->
@@ -250,13 +228,9 @@ Adverb  Comparative   Superlative<br>Ex. fast      faster  the fastest<br>1. har
 
 8. My daughter cooks ______________________________(well) than I do, but my husband cooks ________________________________ (well) of all of us. 9. Rene speaks ______________________________ (fluently) of all the ESL students in the class. 10. The teacher arrived ____________________________(late) than the students. 
 
-*[imagen no publicada]*
-
 6 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
-
-*[imagen no publicada]*
 
 Comparatives & Superlatives 
 
@@ -272,13 +246,9 @@ Comparatives & Superlatives
 
 1. turtle/ rabbit/ fox   __________________________________________________________________ ___________________________________________________________________________________ ___________________________________________________________________________________ 2. feather/ book/ television  _____________________________________________________________ ___________________________________________________________________________________ ___________________________________________________________________________________ 3. running shoes/ bedroom slippers/ high heeled shoes _______________________________________ ___________________________________________________________________________________ ___________________________________________________________________________________ 4. bicycle/ motorcycle/ car  _____________________________________________________________ ___________________________________________________________________________________ ___________________________________________________________________________________ 5. teacher/ doctor/ lawyer  ______________________________________________________________ ___________________________________________________________________________________ ___________________________________________________________________________________ 6. egg/ pancake/ donut _________________________________________________________________ ___________________________________________________________________________________ ___________________________________________________________________________________ 
 
-*[imagen no publicada]*
-
 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
-
-*[imagen no publicada]*
 
 Comparatives & Superlatives 
 
@@ -308,15 +278,11 @@ Comparatives & Superlatives
 |19. Shaun sings even __________________(beautiful) than her mother, who is a famous opera star. In fact, she|
 |has ___________________ (beautiful) voice I’ve ever heard.|
 
-*[imagen no publicada]*
-
 8 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
 
 Comparatives & Superlatives 
-
-*[imagen no publicada]*
 
 # Answers
 
@@ -330,8 +296,6 @@ Comparatives & Superlatives
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 9 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 ### Page 3.
 
@@ -357,15 +321,11 @@ Comparatives & Superlatives
 
 16. more often      17. the most expensive      18. the worst      19. more beautifully / the most beautiful 
 
-*[imagen no publicada]*
-
 12 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
 
 Comparatives & Superlatives 
-
-*[imagen no publicada]*
 
 # Comparatives and Superlatives of Adjectives
 

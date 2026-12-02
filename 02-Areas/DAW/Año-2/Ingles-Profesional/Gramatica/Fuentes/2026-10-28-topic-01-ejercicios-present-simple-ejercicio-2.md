@@ -21,8 +21,6 @@ Grammar Practice Worksheets✎
 
 Simple Present & Present Progressive 
 
-*[imagen no publicada]*
-
 # Simple Present Tense
 
 **Choose the correct verb from the list below to complete the following sentences. Use the correct form of the simple present tense.** 
@@ -31,8 +29,6 @@ fix     stand     speak     drink     eat     do   wear have     wash     make  
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 1. I  ___________ breakfast at 7:00 every morning. 
 
@@ -86,13 +82,9 @@ Ex. 1. She is Japanese. She doesn’t speak French.
 
 13. That restaurant ________________ breakfast. 14. The children ______________ early on the weekend. 
 
-*[imagen no publicada]*
-
 Copyright 2008.  This eBook is produced and distributed by Red River Press Inc.  All rights reserved.  The contents within this e-book/document may only be photocopied by members of ESLlibrary.com in accordance with membership terms and conditions. Contact <u>info@esl-library.com</u> for complete details. 
 
 Grammar Practice Worksheets✎ 
-
-*[imagen no publicada]*
 
 Simple Present & Present Progressive 
 
@@ -108,8 +100,6 @@ Grammar Practice Worksheets✎
 
 Simple Present & Present Progressive 
 
-*[imagen no publicada]*
-
 # Simple Present Tense – Information Questions
 
 Use the correct question word (_who, what, where, when, why, how many_) and the simple present tense to make information questions. The underlined words are the answers to the questions. 
@@ -121,8 +111,6 @@ Copyright 2008.  This eBook is produced and distributed by Red River Press Inc. 
 Grammar Practice Worksheets✎ 
 
 Simple Present & Present Progressive 
-
-*[imagen no publicada]*
 
 # Simple Present Tense and Frequency Adverbs
 

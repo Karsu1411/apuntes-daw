@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 S S The rubbish bins rubbish bins jed I deliver the once a week. — V ol 490 letters in the Y \| Q S\\ oncea week. TE The letters are delivered in
 
 the morning.

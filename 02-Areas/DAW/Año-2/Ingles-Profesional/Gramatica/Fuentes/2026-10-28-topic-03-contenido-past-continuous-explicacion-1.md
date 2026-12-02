@@ -21,17 +21,11 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 _ESL resources for students & teachers_ 
 
-*[imagen no publicada]*
-
 # Past continuous
 
 The past continuous, or past progressive, is used to talk about actions that were in progress at a specific time in the past. It is created using the past of _be (was/were)_ and the verb + ing (known as the present participle). 
 
 ## Past continuous structure
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
@@ -83,8 +77,6 @@ We can also specify the time in the past with a _when_ past time clause (often c
 
 - Mark and Jenny were shopping <u>when they heard the news.</u> 
 
-*[imagen no publicada]*
-
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
 ## An action that happened in parallel with another continuous action in the
@@ -129,8 +121,6 @@ We can use the past continuous to show that an action was repeated with a freque
 
 - ~~They~~ ~~were sending~~ ~~20 emails yesterday~~. They sent 20 emails yesterday. 
 
-*[imagen no publicada]*
-
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
 ## Past habits whose frequency was surprising, annoying or emphasised
@@ -171,4 +161,3 @@ Certain verbs cannot (usually) be used in continuous tenses. These are verbs tha
 
 - When her boss made that comment, she ~~was knowing~~ knew she had to quit. 
 
-*[imagen no publicada]*

@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 EN Modal verbs: general notes
 
 Modal verbs (e.g. can, could, may, might, must, shall, should, will, would) are special auxiliaries which add to the meaning of other verbs. (See also Units 14 and 15.) They follow these rules:

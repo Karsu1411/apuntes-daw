@@ -17,17 +17,9 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-08-ejercicios-6-unless-ex.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 # REWRITE THE SENTENCES USING UNLESS:
 
 1.-If he doesn’t come to the party, I’ll be really bored. He ………………………………………………unless he………………………………… 2.-You’ll make a lot of money if you sign the contract. You ………………………………………………unless ……………………… 3.-We’ll talk to her if she apologizes. We ……………………………………….unless ……………………….. 4.- Her father won’t let her go out if she doesn’t promise to come before midnight. Her father ………………………… unless ……………………… 5.-The baby will cry louder if you don’t give him some more milk. The baby …………………………………………… 6.-Your friends will get lost if they don’t buy a good map. Unless …………………………………………………. 
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 - 7.-Martha won’t buy her a new car if she doesn’t get her wages soon. 
 
@@ -35,11 +27,7 @@ She ………………………………………………….
 
 - 8.-That student will fail the exam if he doesn’t answer correctly. That student ……………………………….. 
 
-*[imagen no publicada]*
-
 - 9.-If Margaret doesn’t give up smoking, she will get lung cancer. She …………………………………………… 
-
-*[imagen no publicada]*
 
 - 10.-They won’t give you the job if you don’t speak English fluently. Unless ……………………………………….. 
 
@@ -47,11 +35,7 @@ She ………………………………………………….
 
 - 12.- If you don’t lose weight, I won’t lend you my long black dress. 
 
-*[imagen no publicada]*
-
 I won’t ……………………………….. 
-
-*[imagen no publicada]*
 
 - 1.-If he doesn’t come to the party, I’ll be really bored. Ill be really bored unless he comes to the party. 
 

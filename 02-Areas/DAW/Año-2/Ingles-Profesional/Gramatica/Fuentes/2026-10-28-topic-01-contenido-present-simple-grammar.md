@@ -19,10 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 # Present Simple
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 We use PRESENT SIMPLE to describe an action that is regular, true or normal. We use the present tense: 
 
 ## 1. For repeated or regular actions in the present time period.
@@ -70,19 +66,13 @@ The spelling for the verb in the third person differs depending on the ending of
 
 ## 1. For verbs that end in -O, -CH, -SH, -SS, -X, or -Z we add -ES in the third person.
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
  go – goes<br> catch – catches<br> wash – washes<br> kiss – kisses<br> fix – fixes<br> buzz – buzzes<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 2 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 ## 2. For verbs that end in a consonant + Y, we remove the Y and add -IES.
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 <br>marry – marries<br><br>study – studies<br><br>carry – carries<br><br>worry – worries<br><!-- End of picture text -->
@@ -94,8 +84,6 @@ NOTE: For verbs that end in a vowel + Y, we just add -S.
 Negative Sentences in the Simple Present Tense 
 
 To make a negative sentence in English we normally use Don't or Doesn't with all verbs EXCEPT To Be and Modal verbs (can, might, should etc.). 
-
-*[imagen no publicada]*
 
 - Affirmative: You speak French. 
 
@@ -129,8 +117,6 @@ The following is the word order to construct a basic negative sentence in Englis
 
 Remember that the infinitive is the verb before it is conjugated (changed) and it begins with TO. For example: to have, to eat, to go, to live, to speak etc. 
 
-*[imagen no publicada]*
-
 ## Examples of Negative Sentences with Don't and Doesn't:
 
 - You don't speak Arabic. 
@@ -160,8 +146,6 @@ When the subject is he, she or it, we add DOES at the beginning to make the affi
 Word Order of Questions with Do and Does 
 
 The following is the word order to construct a basic question in English using Do or Does. 
-
-*[imagen no publicada]*
 
 |Do/Does|Subject|Verb*|The Rest of the sentence|
 |---|---|---|---|
@@ -197,4 +181,3 @@ In questions that use do/does it is possible to give short answers to direct que
 |Does she like chocolate?|Yes,she does.|No,she doesn't.|
 |Does it have four wheels?|Yes,it does.|No,it doesn't.|
 
-*[imagen no publicada]*

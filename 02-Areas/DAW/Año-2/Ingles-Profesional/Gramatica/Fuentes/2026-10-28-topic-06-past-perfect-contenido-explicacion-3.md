@@ -21,25 +21,17 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 _ESL resources for students & teachers_ 
 
-*[imagen no publicada]*
-
 # Past perfect
 
 The past perfect tense is used to show that an action or state happened before another specified time in the past and is therefore used to sequence these past events. The time in the past that the action or state happened before must either be stated or be known by the listener. We can specify a time in the past by using a completed past time word, or with a simple past time clause. 
 
 ## How to form the past perfect
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
 ## Sequencing past events
 
 The past perfect shows that an event happened before another time in the past. 
-
-*[imagen no publicada]*
 
 We use the past perfect to show that an event happened before a certain time in the past. The past time can be specified using a preposition followed by the past time: 
 
@@ -70,8 +62,6 @@ Sometimes, the past perfect tense is contained in a time clause (e.g., after, on
 - _<u>As soon as she had finished cooking, they started eating.</u>_ 
 
 Either way, the past perfect shows which of two past events happened first, while the simple past shows which event happened later. In the examples below, which all use when time clauses, the past perfect must be used to show which event happened first. If the simple past were used instead of the past perfect, it would suggest the two events happened simultaneously: 
-
-*[imagen no publicada]*
 
 **`your`** ENGLISH **`PAL`** 
 
@@ -107,15 +97,11 @@ The past perfect can be used to show a reason why something happened in the past
 
 The past perfect can show that a state existed up until a certain point in the past: 
 
-*[imagen no publicada]*
-
 - _They had lived in Prague for five years when they moved back to England._ 
 
 - _Chris and April had been married for 12 years before they got divorced._ 
 
 - _They had known each other for seven years before the argument._ 
-
-*[imagen no publicada]*
 
 **`your`** ENGLISH **`PAL`** _ESL resources for students & teachers_ 
 
@@ -129,4 +115,3 @@ Remember that we only use the past perfect in relation to another time or event 
 
 - ~~Paul~~ ~~had won~~ ~~a gold tournament~~ ~~in 2017~~. Paul won a golf tournament in 2017. 
 
-*[imagen no publicada]*

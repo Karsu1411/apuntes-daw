@@ -96,8 +96,6 @@ _Provided (that) / Providing (that) / As long as / So long as you promise to be 
 |_Past Simple_|_Conditional Simple_|
 ||_Modal Verb_|
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 2<br><!-- End of picture text -->
 
@@ -329,8 +327,6 @@ ______________________________________________________________________________
 > [!warning] Maquetación en columnas
 > Esta parte de la página 6 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 - 1) If you _ _<u>wear a coat, you aren’t cold.</u>_ ____________________________________________________ 
 
 ENGLISH GRAMMAR<sup>Conditional Sentences</sup> 
@@ -352,8 +348,6 @@ ENGLISH GRAMMAR<sup>Conditional Sentences</sup>
 **7. Match and write Zero Conditional sentences.** 
 
    - 1) you mix blue and yellow 
-
-*[imagen no publicada]*
 
 - 2) clouds meet cold air 
 
@@ -429,17 +423,11 @@ COME      MAKE       NOT HAVE      NOT POST      GIVE      SEE
 
 ## 10. Read, choose and complete.
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 get a small part in a film                       visit us                          go to bed<br>meet Stanley and Peter                          invite our friends for dinner<br>need your help                            make some fresh lemonade                   see this film<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 8 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 1) If Fiona is lucky, she __ may get a small part in a film________________________ __. (may)<br>2) If you’re tired, you _____________________________________________________. (should)<br>3) If we catch a lot of fish, we __________________________________________________. (could)<br>4) If you go to the park now, you _________________________________________________. (might)<br>5) If you are thirsty, I _____________________________________________________. (can)<br>6) If you like comedies, you ___________________________________________________. (must)<br>7) If Tricia is in our town, she ____________________________________________________. (may)<br>8) If the work is difficult, I ______________________________________________________. (might)<br><!-- End of picture text -->
@@ -672,8 +660,6 @@ _JANE_: Nicola, I can’t come to the cinema with you. If I<sup>1</sup> ________
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 12 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 _NICOLA_: Why are you so busy? _JANE_: I’ve got a History test tomorrow. I wish I<sup>3</sup> ________________________ (can come) with you. We<sup>4</sup> ______________________ (have) a great time. _NICOLA_: But, Jane… tomorrow… _JANE_: Life<sup>5</sup> __________________________ (be) much easier if we didn’t have to go to school. We 6___________________________ (do) so many things if we 7_________________________ (have) more free time. _NICOLA_: Jane! Listen to me! You don’t have to do any homework for tomorrow! It’s a school holiday. _JANE_: Oh…! I wish<sup>8</sup> __________________________ (not be) so silly. 
 
@@ -928,8 +914,6 @@ BE              HAVE (x3)           NOT CRASH            NOT MEET           PLAY
 > [!warning] Maquetación en columnas
 > Esta parte de la página 15 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 - 1) If my Dad ___ _<u>hadn’t had</u>_ ___ a tooth ache, he ___ _<u>wouldn’t have met</u>_ <u>___ my Mum. She was his</u> dentist! 
 
 - 2) If I ________________________ a sister, she __________________________ play with me. Unfortunately, I’ve got an older brother and he is always busy with his computer. 
@@ -1092,8 +1076,6 @@ _KATE:_ OK. I will. Bye.
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 18 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
       - c) if I hadn’t already promised to go with Yvonne. 
 

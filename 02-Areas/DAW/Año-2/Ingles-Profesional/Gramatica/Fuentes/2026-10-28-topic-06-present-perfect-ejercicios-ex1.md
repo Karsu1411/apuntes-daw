@@ -127,8 +127,6 @@ www.recursosencasa.wordpress.com
 
 Recursos en casa 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 c. I / paella   / curry   (cook)<br>__________________________________________________<br>__________________________________________________<br>d. My brother / a mountain  / a tree   (climb)<br>__________________________________________________<br>__________________________________________________<br>e. We / to the bank   / to the post office   (go)<br>__________________________________________________<br>__________________________________________________<br>f. Becky / in a helicopter  / in a plane   (fly)<br>__________________________________________________<br>__________________________________________________<br><!-- End of picture text -->
 

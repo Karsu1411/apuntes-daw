@@ -162,4 +162,3 @@ needn’t • mustn’t • ought to • have to • might • couldn’t
 > [!warning] Maquetación en columnas
 > Esta parte de la página 2 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*

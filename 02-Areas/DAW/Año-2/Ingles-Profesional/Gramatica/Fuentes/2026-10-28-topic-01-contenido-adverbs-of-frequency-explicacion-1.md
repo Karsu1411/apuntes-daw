@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
 ### Quick and Handy Grammar Review
@@ -66,8 +64,6 @@ Copyright 2016, Red River Press Inc. For use by members of ESL Library in accord
 
 ## Página 2
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
 ### Quick and Handy Grammar Review cont.
@@ -91,8 +87,6 @@ Adverbs of frequency have three sentence patterns in English.
 Copyright 2016, Red River Press Inc. For use by members of ESL Library in accordance with membership terms. 3
 
 ## Página 3
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 

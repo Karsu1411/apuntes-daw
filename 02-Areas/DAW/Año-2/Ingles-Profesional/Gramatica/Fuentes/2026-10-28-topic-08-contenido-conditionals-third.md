@@ -65,8 +65,6 @@ If I had had **’d had** time, I would have sent you an email.
 
 - The **third conditional** always refers to the past. The **second conditional** refers to the present or future: If it had rained last night, I would have stayed at home. _(It didn’t rain last night - past)_ If it was raining now, I would stay at home. _(It isn’t raining now - present)_ 
 
-*[imagen no publicada]*
-
 1/2 
 
 **You can review this worksheet online at www.linguahouse.com/ex** Review your flashcards at least 3-5 times a week for 20 minutes to keep the material fresh in your memory. ⃝c Linguahouse.com

@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-06-since-for-just-ejercicios-ex-1.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # The Present Perfect with Already, Just, Still and Yet Exercise
 
 � In affirmative sentences Dad’s just washed up. He finished a few minutes ago � In affirmative sentences Dad’s already washed up. It’s done but we don’t know when � In negative sentences Dad still hasn’t washed up. The dirty plates are still in the sink � In negative sentences Dad hasn’t washed up yet. The dirty plates are still in the sink � In questions Has Dad washed up yet? You want to know 
@@ -69,13 +67,9 @@ B Now write some examples of your own.
 
 1............................................................................................................................................ 2............................................................................................................................................ 3............................................................................................................................................ 4............................................................................................................................................ 
 
-*[imagen no publicada]*
-
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2009 
 
 www.autoenglish.org 
-
-*[imagen no publicada]*
 
 ### Answers
 
@@ -104,8 +98,6 @@ www.autoenglish.org
 - 14 Bobby: Can I go online now, please? Begonia: Sorry. I still haven't finished using the computer. 
 
 - 15 Have you seen the movie Bowling for Columbine yet? 16 I still haven’t booked my ticket. I must do it today. 
-
-*[imagen no publicada]*
 
 Written by Bob Wilson ©Robert Clifford McNair Wilson 2009 
 

@@ -99,8 +99,6 @@ Copyright 2016, Red River Press Inc. For use by ESL Library members only. **(INT
 
 #### Repeated Past Action
 
-*[imagen no publicada]*
-
 Use the present perfect even if a finished past action happened more than once. Do not mention **when** it occurred. 
 
 #### Shorter Time Frames
@@ -121,15 +119,11 @@ For shorter time frames (usually within one day), the present perfect progressiv
 
 ##### LONGER TIME FRAMES
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Present Perfect Present Perfect Progressive<br>Pattern have / has + p.p. have / has + been +  -ing  verb<br>shows an action that started in the  shows an action that started in the<br>Use past, continues to the present, and  past, continues to the present, and<br>may  continue into the future will  continue into the future<br>Diagram<br>Time Markers for, since, ever since, all for, since, ever since, all<br>• I  have been studying<br>• I  have studied  English for eight years.<br>English for eight years.<br>• He  has lived  in the same<br>• He  has been living  in the same<br>Examples house since he was a child.<br>house since he was a child.<br>• She  has talked  about<br>• She  has been talking<br>her new job for days.<br>about her new job for days.<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2016, Red River Press Inc. For use by ESL Library members only. **(INT / V E R S I O N 3.1)** 
 
@@ -347,8 +341,6 @@ Match the situations on the left with the causes on the right.
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 8 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 - a) She’s been leaning against the blackboard. 
 
@@ -583,15 +575,11 @@ Present Perfect Progressive
 
 Complete the following sentences with the correct form of the verb in brackets (present perfect or present perfect progressive). 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 1. I have been writing emails since 10:00 this morning. So far, I have finished about 20.<br>(write) (finish)<br>2. I love that restaurant. I there many times.<br>(eat)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 15 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 3. Go and wake your father up. He all afternoon. 
 
@@ -599,24 +587,16 @@ Complete the following sentences with the correct form of the verb in brackets (
 
 4.  Laura is at the mall. She all morning. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 (shop)<br><!-- End of picture text -->
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 She three pairs of shoes, two dresses, and a coat.<br>(buy)<br>5.  They that office tower for almost two years.<br>(build)<br>So far, it over $200 million dollars.<br>(cost)<br><!-- End of picture text -->
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 6. The boys all afternoon. They ten fish so far.<br>(fish) (catch)<br><!-- End of picture text -->
 
 7. Let’s sit down. I’m tired. We for hours. 
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 (dance)<br><!-- End of picture text -->

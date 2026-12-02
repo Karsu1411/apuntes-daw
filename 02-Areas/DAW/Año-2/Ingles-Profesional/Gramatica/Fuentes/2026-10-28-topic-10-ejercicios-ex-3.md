@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-10-ejercicios-ex-3.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # Reported Statements Mixed Exercise
 
 Change this direct speech into reported speech. 
@@ -48,8 +46,6 @@ Change this direct speech into reported speech.
 
 May be freely copied for personal or classroom use. 
 
-*[imagen no publicada]*
-
 |11. "I don't like chocolate"|
 |---|
 |She told me ________________________________________________________|
@@ -72,8 +68,6 @@ May be freely copied for personal or classroom use.
 |20. "I was sleeping when Julie called"<br>She said ___________________________________________________________|
 
 ©perfect-english-grammar.com May be freely copied for personal or classroom use. 
-
-*[imagen no publicada]*
 
 ## Answers
 

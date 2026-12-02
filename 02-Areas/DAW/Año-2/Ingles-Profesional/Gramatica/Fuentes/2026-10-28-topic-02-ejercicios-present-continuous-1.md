@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-02-ejercicios-present-continuous-1.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 # Present Continuous.
 
 |**Exercises.**||
@@ -40,19 +38,11 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 |5. They ______|____ (not swim) in the sea.|
 |6. Sue ______|____ (stay) at home today.|
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 ## Write the questions and the short answers.
 
 1. your dad / work / today /? 
 
 _____________________________ Yes, _________________________ 2. you / have a good time / on holiday /? _____________________________ Yes, _________________________ 3. your mum / cook dinner / now /? _____________________________ Yes, _________________________ 4. your friends / play football /? _____________________________ Yes, _________________________ **Complete the dialogues.** 1. a. I´m going on holiday. b. Where ______________? 2. a. He´s cooking dinner. b. What ______________? 3. a. My sister is going to England. b. Who ______________? 4. a. We aren´t staying in a hotel. b. Where ______________? 
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 ## Present continuous.
 
@@ -80,10 +70,6 @@ _____________________________ Yes, _________________________ 2. you / have a goo
 |21. __________|_ they ___________ (read) magazines?|
 |Yes, they are.||
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 22. ___________ you ___________ (learn) English? Yes I am. 23. ___________ Helen ___________ (write) a letter? No, she isn´t. 24. ___________ Sarah ___________ (play) the guitar? Yes, she is. 25. We ___________ (not play) basketball. 
 
 ## Present continuous.
@@ -106,21 +92,10 @@ _____________________________ Yes, _________________________ 2. you / have a goo
 
 17. Eva ___________ (sing). 
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 18. Mati ___________ (listen) to the radio. 19. Jose ___________ (walk) to school. 20. Javi ___________ (write) a letter. 21. What ___________ the boys ___________ (do) now? 22. Angela ___________ (eat) spaghetti. 23. What ___________ your teacher ___________ (say)? 24. Juanma ___________ (play) with the dog. 25. Where ___________ Eva and Mar ___________ (sit)? 
 
 - **Present continuous.** 1. I ____________ (learn) how to swim. 2. I ____________ (eat) my lunch. 3. I ____________ (watch) television. 4. She ____________ (read) a book. 5. Dad ____________ (bake) a cake. 6. My sister ____________ (listen) to music. 7. Peter ____________ (clean) his car. 8. The dog ____________ (bark) in the garden. 9. We ____________ (sing) our favourite song. 10. My brother and I ____________ (play) a computer game. 11. The teachers ____________ (show) us a film. 12. They ____________ (bring) a TV in the classroom. 13. She´s bored. Her friend ____________ (watch) TV again. 
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 14. Martin´s excited. Chelsea ____________ (win) the match.<br>15. I´m scared. A big dog ____________ (stand) in front of me.<br>16. She´s happy. She ____________ (not work) today.<br>17. I´m worried. It ____________ (rain) and I haven´t got<br>     an umbrella.<br>18. The teacher is annoyed. We ____________ (not listen).<br>19. What ____________ you ____________ (wait) for?<br>      I´m ____________ (wait) for John.<br>20. ____________ it ____________ (snow)?<br>     No, it ____________ (rain).<br>21. What ____________ you ____________ (do) today?<br>     We ____________ (go) to the park.<br>22. ____________ you ____________ (listen) to me?<br>     No, I ____________ (listen) to the radio.<br>23. ____________ you ____________ (watch) TV?<br>     No, we ____________ (study).<br>24. What ____________ you ____________ (do)?<br>      I ____________ (do) my homework.<br>25. ____________ they ____________ (sleep)? Yes, they are.<br><!-- End of picture text -->
 
-*[imagen no publicada]*

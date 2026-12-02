@@ -17,8 +17,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 > [!info] Fuente
 > Copia en Markdown de `2026-10-28-topic-08-contenido-unless.pdf` (pdf). El original se borró tras verificar la conversión; esta copia no se edita, salvo para corregir la conversión.
 
-*[imagen no publicada]*
-
 Este nexo condicional no ha salido hasta ahora, al menos, en los libros que usamos en la UNI. 
 
 **Unless** se traduce en español por **a menos que**. 

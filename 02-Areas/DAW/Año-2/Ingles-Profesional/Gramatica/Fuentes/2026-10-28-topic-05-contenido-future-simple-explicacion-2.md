@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
 ### Grammar Notes
@@ -65,8 +63,6 @@ For example, if you have plans to go camping next weekend and someone asks you w
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 2
 
 ## Página 2
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 
@@ -118,8 +114,6 @@ Sometimes English speakers use the present progressive form (*be + -ing verb*) t
 Copyright 2019, Red River Press Inc. For use by ESL Library members only. (LOW INT – INT / VERSION 3.0) 3
 
 ## Página 3
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Simple Future** · Grammar Practice Worksheets
 

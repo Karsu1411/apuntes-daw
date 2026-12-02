@@ -34,8 +34,6 @@ I work **ed** <u>Ortografía de las formas de pasado regulares</u> You work **ed
 > [!warning] Maquetación en columnas
 > Esta parte de la página 1 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
 <u>Pronunciación de la terminación “-ed” de pasado</u> 
 
 Se puede pronunciar como /t/, /d/ o /id/, dependiendo del sonido en el que acabe el infinitivo: 

@@ -138,8 +138,6 @@ To have a conversation you must be able **to ask** and **to answer** **<u>QUESTI
 |Which buses||go to|Cadiz?|The number 100|
 |Who||lives|in that house?|Sarah|
 
-*[imagen no publicada]*
-
 # 3. CHOICE QUESTIONS:
 
 |**Auxiliary verb**|**Subject**|**Main**||**OR**||**Answer in the**|

@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
 ### Exercise 1
@@ -45,8 +43,6 @@ Ex. My parents *usually* (80%) drink coffee in the morning.
 Copyright 2016, Red River Press Inc. For use by members of ESL Library in accordance with membership terms. 5
 
 ## Página 2
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
@@ -73,8 +69,6 @@ Ex. tests / difficult / English / are / often
 Copyright 2016, Red River Press Inc. For use by members of ESL Library in accordance with membership terms. 6
 
 ## Página 3
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
@@ -107,8 +101,6 @@ Copyright 2016, Red River Press Inc. For use by members of ESL Library in accord
 
 ## Página 4
 
-*[imagen no publicada]*
-
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
 ### Exercise 4
@@ -126,8 +118,6 @@ Describe a typical day. Write at least 10 sentences. Use adverbs of frequency.
 Copyright 2016, Red River Press Inc. For use by members of ESL Library in accordance with membership terms. 8
 
 ## Página 5
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
@@ -159,8 +149,6 @@ Walk around your class and ask your classmates the questions below. Try to talk 
 Copyright 2016, Red River Press Inc. For use by members of ESL Library in accordance with membership terms. 9
 
 ## Página 6
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 
@@ -198,8 +186,6 @@ Circle the correct answer. (In the example, number 1, *b) rarely* is circled.)
 Copyright 2016, Red River Press Inc. For use by members of ESL Library in accordance with membership terms. 10
 
 ## Página 7
-
-*[imagen no publicada]*
 
 ESLlibrary.com · **Adverbs of Frequency** · Grammar Practice Worksheets
 

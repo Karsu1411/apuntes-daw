@@ -19,8 +19,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## Página 1
 
-*[imagen no publicada]*
-
 24
 
 EN Relative clauses We can give information about someone, something or somewhere by adding a relative clause. We use a relative pronoun: who, which, whose, where or that: relative pronoun This is the sitting room which belongs to the Baxter family, relative clause

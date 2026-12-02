@@ -19,17 +19,11 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-fuente]
 
 ## RELATIVE CLAUSES
 
-*[imagen no publicada]*
-
 **WHO - para referirnos a personas WHICH - para referirnos a objetos** 
 
 WHOM - para refererirnos a personas (más formal) y siempre que hablemos de persona y tengamos una preposición ante el relativo (to whom). WHOSE - para indicar posesión WHERE - para referirnos a un lugar WHEN - para referirnos a un momento WHY - para indicar una razón 
 
-*[imagen no publicada]*
-
 **Aportan información esencial para entender de quién o de qué estamos hablando.** 
-
-*[imagen no publicada]*
 
 ##### En este tipo de relative clauses which y who pueden sustituirse por that.
 
@@ -41,8 +35,6 @@ The exercise (which) the teacher corrected was really hard.
 
 sujeto podemos omitirlo 
 
-*[imagen no publicada]*
-
 **Aportan información extra no esencial para entender a quién o a qué nos referimos** 
 
 **Van entre comas** 
@@ -50,14 +42,6 @@ sujeto podemos omitirlo
 NUNCA usaremos that en este tipo de relative clauses 
 
 **NO podemos omitir el pronombre relativo** 
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
-*[imagen no publicada]*
 
 RELATIVE CLAUSES 
 
@@ -98,8 +82,6 @@ Complete the sentences with a relative pronoun.
 - **4- My uncle has a brand new car. It cost him a fortune.** 
 
 **5- My laptop stopped working last night. I have been using it for 5 years.** 
-
-*[imagen no publicada]*
 
 RELATIVE CLAUSES 
 
@@ -171,4 +153,3 @@ My uncle has a brand new car which cost him a fortune.
 
 My laptop, which I have been using for 5 years, stopped working last night. 
 
-*[imagen no publicada]*

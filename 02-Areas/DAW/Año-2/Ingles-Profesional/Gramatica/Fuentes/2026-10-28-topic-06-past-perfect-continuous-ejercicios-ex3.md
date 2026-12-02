@@ -118,15 +118,11 @@ This verb tense has three parts to it! Here’s how it is formed:
 
 - **Final Result** = had + been + -ing verb 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Past Perfect had + past participle<br>Progressive be + -ing verb<br>Past Perfect Progressive had + been + -ing verb<br>Example I had been studying.<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 3 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2018, Red River Press Inc. For use by ESL Library members only. **(ADV / V E R S I O N 3.0)** 
 
@@ -140,15 +136,11 @@ Past Perfect Progressive
 
 How can we tell when the past perfect tense is needed instead of the past perfect progressive? With the past perfect, two past actions happen at different times. The first action was finished before the second one occurred. Compare these two tenses in the chart below. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Tense Past Perfect Past Perfect Progressive<br>Diagram<br>1 2 1 2<br>Form had + past participle had + been + -ing verb<br>Function The first past action  finished The first past action  continued<br>before the second past action. until the second past action.<br>Time Markers • by the time (Note: The typical past markers  • by the time (Note: The typical progressive<br>• when last,  yesterday, and  ago  are often  • when markers  for  and  since  are often<br>• before additionally used.) • before additionally used.)<br>• after<br>Examples • My friend  had texted  me   •  My sister  had been studying  English<br>five times before I answered.  for 11 years before she entered university.<br>• I  had finished  dinner by the   •  We  had been waiting  since 5:00 pm<br>time he called me last night. when she finally arrived two hours later.<br>•  By the time she got home,   •  When he called me at midnight,<br>someone  had fixed  the door. I  hadn’t been sleeping  for very long.<br>•   Had  you already  made  plans  •   Had  you  been traveling  all night<br>when I invited you for coffee yesterday? by the time you got to your hotel?<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 4 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2018, Red River Press Inc. For use by ESL Library members only. **(ADV / V E R S I O N 3.0)** 
 
@@ -162,47 +154,29 @@ Past Perfect Progressive
 
 Write the past perfect progressive form of the verbs in parentheses. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. By the time she called me, I had been doing my homework for three hours.<br>(do)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 5 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 1.  She university for six years before she graduated.<br>(attend)<br>2. He for nine hours by 8:00 am.<br>(sleep)<br><!-- End of picture text -->
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 3. By the time she got to my house, I for ages.<br>(clean)<br><!-- End of picture text -->
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 4. We for 45 minutes before you joined us.<br>(hang out)<br><!-- End of picture text -->
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 5. I here long before I moved to a new apartment.<br><!-- End of picture text -->
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 (live, not)<br><!-- End of picture text -->
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 6. My friend at our company for eight years before he quit.<br>(work)<br>7.  The security guard the building all night by the time I got to the office.<br>(patrol)<br><!-- End of picture text -->
-
-*[imagen no publicada]*
 
 <!-- Start of picture text -->
 8. By 11:00 pm last night, we for only an hour.<br>(sleep)<br>9.  he long when she finally arrived?<br>(wait)<br>10.  the children quietly before their mother got home?<br>(play)<br><!-- End of picture text -->
@@ -275,15 +249,11 @@ Past Perfect Progressive **Grammar Practice Worksheets**
 
 Write the verbs in parentheses in the past perfect or past perfect progressive tense. 
 
-*[imagen no publicada]*
-
 <!-- Start of picture text -->
 Ex. By the time my coworker bought a new car, she had been taking the bus for 11 years.<br>(take)<br>1.  My friends to the party by the time I got home.<br>(go)<br>2. They for months when their moving day finally arrived.<br>(pack)<br>3. Everyone the office by the time I finished work.<br>(leave)<br>4. My son at home for 18 years by the time he left for university.<br>(live)<br>5. When the doctor finally saw me, I for an hour and a half.<br>(wait)<br>6. By this time last month, she at this company for 12 years.<br>(work)<br>7.  My neighbor his deck for a week before I complained about the noise.<br>(renovate)<br>8.  you eating before they came over?<br>(finish)<br>9. By the time the ceremony was over, we that we wouldn’t go again next year.<br>(decide)<br>10.  you here long before the meeting started?<br>(sit)<br><!-- End of picture text -->
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 8 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 Copyright 2018, Red River Press Inc. For use by ESL Library members only. **(ADV / V E R S I O N 3.0)** 
 
@@ -299,8 +269,6 @@ Think back on your life so far. What had you accomplished at age 10, 15, 16, 19,
 
 #### Examples:
 
-*[imagen no publicada]*
-
 - When I graduated from high school, I had been studying English for five years. 
 
 - I had traveled to Europe twice by the time I was 15. 
@@ -310,8 +278,6 @@ Think back on your life so far. What had you accomplished at age 10, 15, 16, 19,
 Now write down several of the accomplishments that your partner told you about. 
 
 #### Example:
-
-*[imagen no publicada]*
 
 - By the time my partner was 30, she had been going to the gym for six years. 
 
@@ -381,8 +347,6 @@ d) had been calling
 
 > [!warning] Maquetación en columnas
 > Esta parte de la página 10 estaba en columnas y el texto puede salir mezclado: la imagen es la referencia.
-
-*[imagen no publicada]*
 
 b) hadn’t been finishing c) are not finished d) are not finishing 
 
