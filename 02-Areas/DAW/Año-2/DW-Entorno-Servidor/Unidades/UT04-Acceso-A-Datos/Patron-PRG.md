@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Si una página que ha procesado un POST se queda en pantalla, **recargar** la vuelve a enviar (el navegador avisa de "reenviar el formulario") y la inserción se duplica. El **patrón PRG** lo evita: el servidor procesa el POST, responde con una **redirección** (`Location`) y el navegador hace un **GET** a la página de resultado. Recargar repite ese GET, que no cambia nada.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```php

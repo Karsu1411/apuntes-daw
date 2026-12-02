@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 **PDO** (*PHP Data Objects*) es la capa entre PHP y la base de datos: una interfaz orientada a objetos que trabaja de la misma forma con distintos gestores (MySQL, MariaDB, PostgreSQL, SQLite...). El usuario nunca toca la base de datos: la aplicación habla con PDO y PDO con el motor. Dos objetos: **`PDO`**, la conexión (`$bd`), y **`PDOStatement`**, una consulta preparada o ejecutada con sus resultados (`$stmt`).
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 Flujo de trabajo: **conectar** (crear el `PDO`) → **preparar** (opcional, con parámetros) → **ejecutar** (`execute()` o `query()`) → **recuperar** (solo en `SELECT`: `fetch()`, `fetchAll()` o `foreach`).

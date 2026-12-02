@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 `foreach` recorre un array elemento a elemento sin índices ni riesgo de salirse de rango. Con `as $clave => $valor` da a la vez la clave (o el índice) y el contenido. La evolución del recorrido: de dos arrays paralelos con `for` (frágil) a una matriz con `foreach`.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```php
