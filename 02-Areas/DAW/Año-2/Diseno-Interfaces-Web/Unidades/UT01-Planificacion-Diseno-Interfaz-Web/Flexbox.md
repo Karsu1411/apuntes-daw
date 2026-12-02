@@ -28,10 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 **Flexbox** coloca los **hijos directos** de un contenedor en **una dimensión** (fila o columna). Se declara en el contenedor: `flex-direction` elige el eje principal, `justify-content` reparte en ese eje, `align-items` alinea en el transversal (por defecto `stretch`), `gap` separa y `flex-wrap` deja saltar de línea. Piensa **desde el contenido** (los ítems se reparten el espacio) y se anida: en la barra, el `header` coloca logo y `nav`, y el `ul` coloca los enlaces.
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 | Propiedad | Valores | Por defecto |

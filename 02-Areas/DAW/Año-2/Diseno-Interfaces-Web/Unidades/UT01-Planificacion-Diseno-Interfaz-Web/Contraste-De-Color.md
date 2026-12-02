@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 La **razón de contraste** mide la diferencia de **luminosidad** entre texto y fondo, de 1:1 a 21:1. El nivel **AA** de las WCAG exige **4,5:1** para el texto normal y **3:1** para el texto grande (unos 24 px, o 18,7 px en negrita), los iconos y los bordes de los controles. Naranja sobre blanco da 2,5:1: con un acento claro, texto oscuro encima. Además, **nada se comunica solo con color**: aproximadamente 1 de cada 12 hombres tiene algún tipo de daltonismo; un mensaje de estado lleva color, icono y texto.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 | Elemento | Mínimo AA |

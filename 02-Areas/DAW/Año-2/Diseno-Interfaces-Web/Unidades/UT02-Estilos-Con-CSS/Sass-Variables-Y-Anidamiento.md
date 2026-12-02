@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Un **preprocesador** añade a CSS lo que no tiene (o no tenía): variables, anidamiento, mixins, funciones y archivos parciales. **Sass** (sintaxis `.scss`) se escribe y se **compila** a un `.css` normal, que es el que se enlaza en el HTML. Las **variables** van con `$` y admiten operaciones (`$espacio * 2`); se sustituyen al compilar, así que en el navegador ya no existen (las [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Variables-CSS|variables CSS]] sí). El **anidamiento** escribe reglas dentro de reglas; `&` es el selector padre.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```bash

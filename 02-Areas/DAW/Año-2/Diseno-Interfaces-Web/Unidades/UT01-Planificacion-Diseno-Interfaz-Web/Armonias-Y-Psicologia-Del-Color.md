@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Las **armonías** salen del círculo cromático: **monocromática** (un tono, varias luminosidades), **análoga** (tonos vecinos), **complementaria** (opuestos: máximo contraste, para un botón) y **triádica** (tres equidistantes). La **psicología del color** asocia emociones a cada color, pero depende de la cultura: orientación, no regla.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 | Color | Asociaciones | Uso típico |

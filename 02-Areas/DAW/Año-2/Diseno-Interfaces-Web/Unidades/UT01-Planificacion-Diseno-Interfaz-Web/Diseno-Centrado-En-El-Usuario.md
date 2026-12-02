@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 El **diseño centrado en el usuario** (DCU) es un proceso que **se repite** hasta que el diseño funciona para los usuarios. Principio: "tú no eres tu usuario". La **persona** es un usuario ficticio que representa a un grupo real: quién es, qué quiere, qué le molesta y qué implica para el diseño.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 1. **Investigar** (usuarios)

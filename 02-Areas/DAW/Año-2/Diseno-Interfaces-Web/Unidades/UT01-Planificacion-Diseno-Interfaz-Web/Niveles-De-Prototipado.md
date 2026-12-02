@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Antes del código se pasa por niveles de fidelidad creciente. El **wireframe** va en **grises** para discutir la **estructura** sin distraerse con colores. Convenciones: rectángulo con X = imagen, líneas grises = texto (el título, más gruesa), etiquetas para lo que no se entienda y versión móvil y escritorio (*mobile first*: en pantalla pequeña no cabe todo y obliga a priorizar).
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 | Nivel | Qué muestra | Herramienta |

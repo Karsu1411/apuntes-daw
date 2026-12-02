@@ -30,8 +30,6 @@ HTML pone el contenido y CSS (*Cascading Style Sheets*, hojas de estilo en casca
 
 No hay «CSS4»: desde CSS3 el lenguaje está dividido en **módulos** que avanzan cada uno a su ritmo, y lo nuevo se llama sin más **CSS moderno**: [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Variables-CSS|variables]] (`var(--color)`), Grid y Flexbox, [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Clamp|clamp()]] para tamaños fluidos, `:has()` (estilar un padre según sus hijos), anidamiento nativo (reglas dentro de reglas, como en [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Sass-Variables-Y-Anidamiento|Sass]]) y *container queries* (estilos según el tamaño del contenedor, no de la pantalla).
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

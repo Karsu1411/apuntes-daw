@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Algunas propiedades pasan de un elemento a sus descendientes: las **de texto** se heredan y basta con ponerlas una vez en `body`. Las **de caja** (márgenes, rellenos, bordes, fondos) no se heredan. El valor `inherit` obliga a un elemento a tomar el valor de su padre.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

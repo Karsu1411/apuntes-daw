@@ -28,9 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Una **media query** son reglas que solo se aplican cuando se cumple una condición. Es el tercer ingrediente del responsive (con el [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Viewport|viewport]] y los elementos flexibles: `%`, `fr`, `max-width`, `rem`, Flexbox y Grid). Un **punto de ruptura** (*breakpoint*) es el ancho donde el diseño cambia: se ponen donde se rompe tu diseño, no según modelos de móvil. Los habituales (Bootstrap): 576, 768, 992, 1200 y 1400 px.
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

@@ -28,9 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 **Mobile first**: la base del CSS es el **móvil**, sin media queries, y se van **añadiendo** reglas con `min-width` para pantallas más grandes. Obliga a priorizar lo importante y el móvil no aplica reglas que no usa. Lo contrario, **desktop first**, parte del ordenador y reduce con `max-width`: hay que "desmontar" el diseño grande.
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 El fondo de una caja puede ser un **color**, una **imagen** o un **degradado** (`linear-gradient`, `radial-gradient`). `background-size` decide cómo se ajusta: **`cover`** rellena todo el hueco (puede recortar) y **`contain`** se ve entera (puede dejar huecos). `background-position` la coloca y `background-repeat` decide si se repite en mosaico. Los degradados no hay que descargarlos y se adaptan a cualquier tamaño.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

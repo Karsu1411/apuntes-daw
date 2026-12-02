@@ -28,9 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 A un elemento le pueden llegar varias reglas que se contradicen. La **cascada** decide cuál gana con tres criterios, en orden: **importancia** (`!important` gana a todo; conviene evitarlo), **especificidad** (gana el selector más concreto: en línea > id > clase > etiqueta) y **orden** (a igualdad, la que está más abajo).
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

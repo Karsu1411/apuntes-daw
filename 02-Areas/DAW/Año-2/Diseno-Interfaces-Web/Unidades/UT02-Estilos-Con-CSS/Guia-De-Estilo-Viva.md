@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 La **guía de estilo** de la UT1 es un **documento vivo**: se actualiza cada vez que se cierra una tarea importante, no solo al final. Con lo de esta unidad hay que añadir: los **puntos de ruptura** usados y qué cambia en cada uno; la **rejilla o el framework** (columnas, contenedor, márgenes, versión de Bootstrap); los **componentes nuevos** (menú móvil, tarjetas, botones, con sus clases); las **variables** (CSS y Sass) con su valor y uso; las **convenciones** (cómo se nombran las clases y cómo está organizado el CSS); los colores de cada **tema**; y un **registro de cambios** con fecha y versión, para que quien se incorpore sepa qué cambió y por qué.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```text

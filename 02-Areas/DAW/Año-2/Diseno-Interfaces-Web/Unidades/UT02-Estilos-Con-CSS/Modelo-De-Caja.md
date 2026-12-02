@@ -28,9 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Todo elemento es una **caja** con cuatro capas: el **contenido**, el **padding** (relleno entre contenido y borde), el **border** y el **margin** (espacio exterior que lo separa de los demás). Por defecto (`content-box`), `width` es solo el contenido y el ancho total suma padding y borde; con `box-sizing: border-box`, `width` lo incluye todo y es mucho más fácil de calcular.
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

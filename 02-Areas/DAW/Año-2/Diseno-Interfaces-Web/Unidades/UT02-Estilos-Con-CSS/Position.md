@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 `position` saca o ajusta un elemento respecto al flujo normal; con `top`, `right`, `bottom` y `left` se mueve. **static** es el flujo normal; **relative** se mueve desde su sitio y sirve de **referencia**; **absolute** se saca del flujo y se coloca respecto al antepasado posicionado más cercano; **fixed**, respecto a la ventana; **sticky** es normal hasta que, al hacer scroll, se pega al borde. `z-index` decide cuál queda encima (el número más alto) entre elementos posicionados.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

@@ -28,10 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 El CSS se une al HTML de tres formas: **en línea** (atributo `style`, afecta a un elemento y tiene máxima prioridad), **interna** (`<style>` en el `<head>`, afecta a esa página) y **externa** (`<link>` a un `.css`, afecta a todas las páginas que lo enlacen). La externa es la recomendada: homogénea, un cambio vale para toda la web, el navegador la guarda en caché y separa contenido de aspecto.
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html

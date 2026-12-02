@@ -28,10 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 La **jerarquía visual** decide el **punto focal**: adónde mira el ojo primero, segundo y tercero. Se construye con tamaño, color y contraste, posición (arriba a la izquierda se ve antes) y peso. Si todo destaca, nada destaca. En la web no se lee, **se escanea**: **patrón F** en páginas con mucho texto (primera línea entera, media línea más abajo y luego el borde izquierdo: lo importante, al principio de títulos y párrafos) y **patrón Z** en portadas con poco texto (logo → menú → diagonal → botón de acción abajo).
 
-*[imagen no publicada]*
-
-*[imagen no publicada]*
-
 ## Sintaxis
 
 | Herramienta | Cómo da importancia |

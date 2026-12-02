@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 La **guía de estilo** es un documento vivo con las reglas visuales y de contenido para que la web sea coherente la haga quien la haga (símil: el reglamento de un deporte). Con biblioteca de componentes es un **sistema de diseño** (Material Design, Human Interface Guidelines, GOV.UK). Se lleva al código con [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Variables-CSS|variables CSS]].
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 Apartados:

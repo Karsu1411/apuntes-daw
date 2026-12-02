@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Los iconos tienen que ser **reconocibles**, de **un mismo estilo** y, si son ambiguos, llevar texto o una descripción accesible (`alt` o `aria-label`). En **SVG**: es vectorial, nítido a cualquier tamaño y se puede colorear con CSS. Librerías: Font Awesome, Material Symbols, Bootstrap Icons, Lucide. El **favicon** es el icono de la pestaña.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html

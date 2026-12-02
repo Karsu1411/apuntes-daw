@@ -28,11 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 El **validador de CSS del W3C** (jigsaw.w3.org/css-validator) comprueba el código por URI, subiendo el archivo o pegándolo. Distingue **errores** (en rojo: propiedad que no existe, valor no válido, falta un `;` o una llave; se corrigen siempre) de **avisos** (en amarillo: funciona pero puede dar problemas, como una fuente sin alternativa; se revisan). Flujo de trabajo: escribir en VS Code → probar con Live Server → depurar con F12 → validar con el W3C.
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

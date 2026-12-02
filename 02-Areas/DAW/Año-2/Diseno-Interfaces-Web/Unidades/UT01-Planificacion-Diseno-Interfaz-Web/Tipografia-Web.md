@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 **Familia** (Arial) frente a **fuente** (una variante: peso y estilo; peso de 100 a 900, 400 normal y 700 negrita). Tipos: **serif** (con remates; títulos, estilo editorial), **sans-serif** (sin remates; la más segura en pantalla, porque a tamaño pequeño sus formas limpias se leen mejor), **monoespaciada** (código) y decorativa (solo logos o titulares). Legibilidad: unos **16 px**, interlineado **1,4–1,6**, líneas de **45–75 caracteres**, texto a la izquierda (no justificado), **máximo 2 familias** y mayúsculas solo en textos muy cortos.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html

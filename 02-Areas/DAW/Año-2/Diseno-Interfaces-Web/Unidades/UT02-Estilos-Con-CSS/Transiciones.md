@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Una **transición** hace que el cambio entre dos estados (por ejemplo, normal y `:hover`) sea suave en lugar de brusco. Se indica qué propiedad cambia y cuánto dura. A algunas personas el movimiento les molesta o marea: se respeta su preferencia con `@media (prefers-reduced-motion: reduce)`.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

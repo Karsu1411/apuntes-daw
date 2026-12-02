@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Bootstrap trae **clases de utilidad** para ajustar casi todo desde el HTML sin escribir CSS (márgenes, rellenos, Flexbox, mostrar u ocultar por breakpoint, texto, colores) y **componentes** listos: menú `navbar` (con botón de hamburguesa en móvil, que necesita el JavaScript de Bootstrap), tarjetas `card`, botones `btn`, alertas, tablas y formularios. Para que no parezca Bootstrap se **personaliza**: con tu CSS cargado después, con sus variables CSS (`--bs-…`) o compilándolo con Sass (la más potente).
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html

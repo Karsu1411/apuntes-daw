@@ -28,9 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 **Grid** coloca en **dos dimensiones**: se define la rejilla en el contenedor y se colocan los hijos. La unidad **`fr`** reparte el espacio libre (`3fr 1fr` divide el ancho en 4 partes: 3 y 1). Con **`grid-template-areas`** se "dibuja" la página con nombres (cada palabra es una celda; si se repite, la zona ocupa varias) y cada hijo dice su zona con `grid-area`. Piensa **desde la rejilla**.
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

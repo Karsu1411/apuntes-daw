@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Primer ingrediente del diseño responsive. Sin la etiqueta **viewport**, el móvil finge ser una pantalla de ordenador (unos 980 px de ancho) y encoge la página entera: todo sale diminuto y las [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Media-Queries|media queries]] no funcionan como se espera. Con ella, usa el ancho real de su pantalla. Ya está en la plantilla de la UT0.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html

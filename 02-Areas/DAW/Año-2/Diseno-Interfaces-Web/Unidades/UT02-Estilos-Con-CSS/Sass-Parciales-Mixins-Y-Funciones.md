@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Sass deja **dividir el CSS en archivos**: los **parciales** empiezan por `_` (no generan un CSS propio) y se reúnen en el archivo principal con **`@use`** (`as *` permite usar sus variables sin prefijo; `@import` está en desuso). Un **mixin** es un bloque reutilizable con parámetros: se define con `@mixin`, se usa con `@include`, y `@content` es lo que se pone entre llaves al usarlo. Con **`@function`** se crean funciones que devuelven un valor.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```scss

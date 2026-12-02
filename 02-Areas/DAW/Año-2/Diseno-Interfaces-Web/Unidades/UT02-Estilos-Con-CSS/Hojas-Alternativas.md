@@ -28,9 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Un mismo HTML puede tener varios aspectos. Tres formas: **`rel="alternate stylesheet"`** (el usuario elige otra hoja en Ver → Estilo de página; hoy solo lo ofrece Firefox), **`media="print"`** (una hoja que solo se aplica al imprimir; muy útil) y **`@media (prefers-color-scheme)`** (la web se adapta sola al modo claro u oscuro del sistema; la más usada hoy, ver [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Variables-CSS|variables CSS]]).
 
-*[imagen no publicada]*
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html

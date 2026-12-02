@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 La **arquitectura de la información** decide qué páginas hay y cómo se conectan; se dibuja en el **mapa de navegación** (*sitemap*), antes que las pantallas. Cuatro pasos: inventario del contenido, agruparlo en secciones con sentido para el usuario, nombres claros con sus palabras y dibujar el mapa (nivel 0 la portada, nivel 1 las secciones del menú, nivel 2 las subsecciones). Estructuras: **jerárquica** (árbol, la mayoría), **lineal** (proceso de compra), **en red** (Wikipedia) y **mixta**. El **flujo de usuario** es el camino para hacer una tarea.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```mermaid

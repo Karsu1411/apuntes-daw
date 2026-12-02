@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Una **plantilla** es una estructura base reutilizable con la parte común hecha (cabecera, menú, pie) y una **zona variable** marcada con comentarios. Ventajas: coherencia, rapidez y mantenimiento (todas las páginas usan el mismo `estilos.css`). Tipos: propias, de frameworks, temas de CMS y de Figma (componente principal e instancias). Las descargadas tienen licencia (MIT, Creative Commons, solo uso personal): no todas permiten uso comercial.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html

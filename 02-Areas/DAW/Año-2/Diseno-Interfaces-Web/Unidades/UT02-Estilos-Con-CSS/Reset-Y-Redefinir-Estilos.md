@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 **Redefinir** es cambiar un estilo que ya existe. Hay cuatro casos: el **estilo por defecto** del navegador para una etiqueta (se pisa con una regla propia: `h1 { font-size: 2.5rem; }`); **reiniciarlo todo** (un *reset*, o `normalize.css`, que en lugar de borrar iguala los navegadores); **una regla propia anterior** (una posterior o más específica la cambia, por la [[02-Areas/DAW/Año-2/Diseno-Interfaces-Web/Unidades/UT02-Estilos-Con-CSS/Cascada-Y-Especificidad|cascada]]); y **un framework** (el CSS propio se carga después, para ganar el empate).
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```css

@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Una web se compone de piezas que se repiten. Las grandes: **cabecera**, **navegación**, **héroe** (bloque grande con titular y botón), **contenido principal**, **lateral** y **pie** (con aviso legal, privacidad y cookies por LSSI y RGPD). Las pequeñas: **CTA** (el botón principal, en color de acento), **tarjeta** (imagen, título, texto breve y botón), formularios, **modal** (sobre la página, fácil de cerrar) y **banner de cookies** (obligatorio con cookies que no son técnicas; aceptar y rechazar igual de fáciles). Lo más importante, *above the fold* (lo que se ve sin hacer scroll).
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 | Componente | Etiqueta | Qué contiene |

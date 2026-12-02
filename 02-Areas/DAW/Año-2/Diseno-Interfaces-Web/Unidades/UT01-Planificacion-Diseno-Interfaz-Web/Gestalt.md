@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 El cerebro no ve elementos sueltos: busca **grupos y formas** automáticamente. Los principios de la **Gestalt** describen cómo, y el diseño los aprovecha para que se entienda qué va con qué sin leer.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 | Principio | Qué dice | En una web |

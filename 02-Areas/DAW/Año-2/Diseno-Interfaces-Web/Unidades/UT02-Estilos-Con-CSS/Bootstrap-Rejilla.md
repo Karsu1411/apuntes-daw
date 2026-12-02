@@ -28,8 +28,6 @@ cssclasses: [karsu, karsu-tipo-apunte, karsu-formato-concepto, karsu-naturaleza-
 
 Un **framework CSS** es un conjunto de estilos ya escritos (rejilla, botones, menús, tarjetas, formularios) que se usan añadiendo **clases** al HTML, responsive desde el principio. Ventajas: rapidez, responsive probado, componentes accesibles y un estándar que cualquiera entiende. Inconvenientes: el HTML se llena de clases, todas las webs se parecen si no se personaliza, se descarga CSS de más y hay que aprender sus clases. **Bootstrap** es el más usado; su **rejilla** tiene 12 columnas: `container` centra y limita el ancho, `row` es una fila y `col-md-8` son 8 de 12 columnas desde 768 px.
 
-*[imagen no publicada]*
-
 ## Sintaxis
 
 ```html
